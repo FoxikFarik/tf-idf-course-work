@@ -1,0 +1,1 @@
+A search engine builds an inverted index mapping each term to the documents containing it. Ranking uses TF-IDF weights and cosine similarity.

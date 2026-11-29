@@ -1,0 +1,1 @@
+Python — популярный язык для анализа данных. Библиотеки Python для data science: pandas, numpy. Python прост в изучении.
