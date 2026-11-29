@@ -1,1 +1,0 @@
-{"version": 2, "meta": {"id": "snap_ba4187c6380296a74abbf025a2c2e11f1a52216d6043c049fb6a82093d06a49c", "session_id": "session_p1nmx1y54cf", "timestamp": 1795964791.2759397}, "files": {".gitignore": null}, "after": {".gitignore": "591badb10478c55357cc954db2188245d640c436c05e1870603fc38aebd50322"}, "reviewed": {}, "line_counts": {".gitignore": {"added": 9, "removed": 0}}}
