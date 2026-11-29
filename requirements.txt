@@ -1,1 +1,4 @@
-matplotlib>=3.7
+matplotlib>=3.7   # CLI --viz и график в GUI (python gui.py)
+
+# GUI (python gui.py)
+PyQt6>=6.7
