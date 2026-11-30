@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """IR-система: обратный индекс + TF-IDF. Запуск: python main.py --help"""
 import argparse
+import json
 import os
 import pickle
 import sys
@@ -99,19 +100,30 @@ def cmd_bool(a):
 
 def cmd_bench(a):
     docs, idx = get_index(a)
-    queries = a.queries or ["поиск информации", "обратный индекс", "search engine", "нейронные сети"]
-    stats = benchmark(idx, docs, queries, a.top, a.runs)
-    print(f"\n{'запрос':<22}{'индекс, мс':>12}{'наивный, мс':>13}{'ускорение':>11}  совпадение")
+    queries = a.queries or ["поиск", "данные", "система", "информация"]
+    stats = benchmark(idx, docs, queries, a.top, a.runs,
+                      warmup=getattr(a, "warmup", 2))
+    print(f"\n{'запрос':<24}{'индекс, мс':>12}{'лин. pre, мс':>14}"
+          f"{'лин. raw, мс':>14}{'× pre':>9}{'× raw':>9}  совпадение")
     for s in stats:
-        print(f"{s['query'][:21]:<22}{s['indexed']*1000:>12.3f}{s['naive']*1000:>13.3f}"
-              f"{s['speedup']:>10.1f}×  {'да' if s['same_results'] else 'НЕТ'}")
+        same = "да" if s["same_pre"] and s["same_raw"] else "НЕТ"
+        print(f"{s['query'][:23]:<24}{s['indexed']*1000:>12.3f}"
+              f"{s['linear_pre']*1000:>14.3f}{s['linear_raw']*1000:>14.3f}"
+              f"{s['speedup_pre']:>8.1f}×{s['speedup_raw']:>8.1f}×  {same}")
+    print("\npre — корпус токенизирован заранее; raw — токенизация всех документов "
+          "на каждый запрос.")
+    out_json = getattr(a, "json", None)
+    if out_json:
+        with open(out_json, "w", encoding="utf-8") as f:
+            json.dump(stats, f, ensure_ascii=False, indent=2)
+        print(f"[json] {out_json}")
     if a.viz:
         from viz import plot_benchmark; plot_benchmark(stats, a.viz); print(f"[viz] {a.viz}")
 
 
 def cmd_shell(a):
     docs, idx = get_index(a)
-    print("Запрос (ранжирование); «b: запрос» — булев; «!запрос» — сравнение с наивным; пусто — выход.")
+    print("Запрос (ранжирование); «b: запрос» — булев; «!запрос» — сравнение с линейным; пусто — выход.")
     while True:
         try:
             q = input("> ").strip()
@@ -123,8 +135,10 @@ def cmd_shell(a):
             if q.startswith("b:"):
                 show(search_boolean(idx, q[2:].strip(), a.top), "Булев")
             elif q.startswith("!"):
-                for s in benchmark(idx, docs, [q[1:].strip()], a.top, 3):
-                    print(f"индекс {s['indexed']*1000:.3f} мс | наивный {s['naive']*1000:.3f} мс | ×{s['speedup']:.1f}")
+                for s in benchmark(idx, docs, [q[1:].strip()], a.top, 3, warmup=1):
+                    print(f"индекс {s['indexed']*1000:.3f} мс | "
+                          f"линейный pre {s['linear_pre']*1000:.3f} мс (×{s['speedup_pre']:.1f}) | "
+                          f"raw {s['linear_raw']*1000:.3f} мс (×{s['speedup_raw']:.1f})")
             else:
                 show(search_tfidf(idx, q, a.top), "TF-IDF")
         except BooleanQueryError as e:
@@ -139,15 +153,21 @@ def run_demo():
     if src is None:
         sys.exit("Не найден sample_corpus. Запустите: python main.py search <папка> \"запрос\"")
     out = lambda name: os.path.join(HERE, name)
+    bench_src = next((p for p in (os.path.join(HERE, "bench_corpus"),
+                                  os.path.join(HERE, "bench_corpus.zip"))
+                      if os.path.exists(p)), src)
     A = lambda **kw: argparse.Namespace(source=src, no_stem=False, cache=None, top=5, **kw)
+    A_bench = lambda **kw: argparse.Namespace(
+        source=bench_src, no_stem=False, cache=None, top=5, **kw)
     sections = [
         ("ИНДЕКС: слово → документы[позиции]", cmd_index, A(show=12, viz=out("index.png"))),
         ("TF-IDF слов документа ml_intro", cmd_tfidf, A(doc="ml_intro")),
         ("ПОИСК с ранжированием", cmd_search, A(query="нейронные сети обучение", viz=out("top.png"))),
         ("БУЛЕВ ПОИСК", cmd_bool, A(query="python AND (данные OR сети) AND NOT java", viz=None)),
         ("БУЛЕВ ПОИСК с фразой", cmd_bool, A(query='"обратный индекс" NOT java', viz=None)),
-        ("СРАВНЕНИЕ с наивным поиском", cmd_bench,
-         A(queries=["поиск информации", "обратный индекс", "python данные"], runs=5, viz=out("bench.png"))),
+        ("СРАВНЕНИЕ с линейным поиском", cmd_bench,
+         A_bench(queries=["поиск", "данные", "система", "информация"],
+                 runs=5, warmup=2, json=None, viz=out("bench.png"))),
     ]
     for title, fn, ns in sections:
         print(f"\n{'=' * 8} {title} {'=' * 8}")
@@ -181,8 +201,11 @@ def main():
     s = sp.add_parser("bool", parents=[common], help="булев поиск")
     s.add_argument("query"); s.add_argument("--viz"); s.set_defaults(f=cmd_bool)
 
-    s = sp.add_parser("bench", parents=[common], help="индекс vs наивный поиск")
-    s.add_argument("-q", "--queries", nargs="+"); s.add_argument("--runs", type=int, default=5)
+    s = sp.add_parser("bench", parents=[common], help="индекс vs линейный поиск")
+    s.add_argument("-q", "--queries", nargs="+")
+    s.add_argument("--runs", type=int, default=10, help="замеров на запрос (по умолчанию 10)")
+    s.add_argument("--warmup", type=int, default=2, help="прогревочных прогонов")
+    s.add_argument("--json", help="сохранить результаты в JSON")
     s.add_argument("--viz", help="PNG с графиком"); s.set_defaults(f=cmd_bench)
 
     s = sp.add_parser("shell", parents=[common], help="интерактивный режим"); s.set_defaults(f=cmd_shell)

@@ -14,7 +14,10 @@ def _short(name: str, n: int = 18) -> str:
 
 def plot_index(index: InvertedIndex, out: str, max_terms: int = 25, max_docs: int = 15):
     """Тепловая карта: строки — слова, столбцы — документы, цвет — вес TF-IDF."""
-    terms = sorted(index.postings, key=lambda t: -sum(index.weights[t].values()))[:max_terms]
+    candidates = [t for t in index.postings if not t.isdigit()]
+    if not candidates:
+        candidates = list(index.postings)
+    terms = sorted(candidates, key=lambda t: -sum(index.weights[t].values()))[:max_terms]
     docs = index.doc_ids[:max_docs]
     data = [[index.weights[t].get(d, 0.0) for d in docs] for t in terms]
     fig, ax = plt.subplots(figsize=(max(6, 0.7 * len(docs) + 3), max(4, 0.3 * len(terms) + 2)))
@@ -41,10 +44,34 @@ def plot_top_results(results: List[Tuple[str, float]], query: str, out: str):
 def plot_benchmark(stats: List[dict], out: str):
     import numpy as np
     x = np.arange(len(stats))
-    fig, ax = plt.subplots(figsize=(max(6, 1.3 * len(stats) + 2), 4.5))
-    ax.bar(x - 0.2, [s["indexed"] * 1000 for s in stats], 0.4, label="Индекс", color="#4C72B0")
-    ax.bar(x + 0.2, [s["naive"] * 1000 for s in stats], 0.4, label="Наивный", color="#C44E52")
+    fig, ax = plt.subplots(figsize=(max(7, 1.5 * len(stats) + 2), 4.8))
+    ax.bar(x - 0.27, [s["indexed"] * 1000 for s in stats], 0.27,
+           label="Индекс", color="#4C72B0")
+    ax.bar(x, [s["linear_pre"] * 1000 for s in stats], 0.27,
+           label="Линейный (pre)", color="#DD8452")
+    ax.bar(x + 0.27, [s["linear_raw"] * 1000 for s in stats], 0.27,
+           label="Линейный (raw)", color="#C44E52")
     ax.set_xticks(x, [s["query"][:18] for s in stats], rotation=20, ha="right")
     ax.set_ylabel("мс (медиана)"); ax.set_yscale("log"); ax.legend()
-    ax.set_title("Индексный vs наивный поиск")
+    ax.set_title("Индексный vs линейный поиск")
+    fig.tight_layout(); fig.savefig(out, dpi=150); plt.close(fig)
+
+
+def plot_scaling(stats: List[dict], out: str):
+    """Время поиска и ускорение в зависимости от числа документов."""
+    import numpy as np
+    n = np.array([s["n"] for s in stats])
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 4.6))
+    ax1.plot(n, [s["indexed"] * 1000 for s in stats], "o-", label="Индекс", color="#4C72B0")
+    ax1.plot(n, [s["linear_pre"] * 1000 for s in stats], "s-", label="Линейный (pre)", color="#DD8452")
+    ax1.plot(n, [s["linear_raw"] * 1000 for s in stats], "^-", label="Линейный (raw)", color="#C44E52")
+    ax1.set_xscale("log"); ax1.set_yscale("log")
+    ax1.set_xlabel("документов"); ax1.set_ylabel("мс на запрос (медиана)")
+    ax1.set_title("Время поиска vs размер корпуса"); ax1.legend(); ax1.grid(alpha=0.3)
+
+    ax2.plot(n, [s["speedup_pre"] for s in stats], "s-", label="× к linear pre", color="#DD8452")
+    ax2.plot(n, [s["speedup_raw"] for s in stats], "^-", label="× к linear raw", color="#C44E52")
+    ax2.set_xscale("log"); ax2.set_yscale("log")
+    ax2.set_xlabel("документов"); ax2.set_ylabel("ускорение, раз")
+    ax2.set_title("Выигрыш индекса"); ax2.legend(); ax2.grid(alpha=0.3)
     fig.tight_layout(); fig.savefig(out, dpi=150); plt.close(fig)

@@ -153,21 +153,115 @@ def naive_search(docs: Dict[str, str], query: str, top_n: int = 10,
     return res[:top_n]
 
 
+# ================= Линейный поиск по предпосчитанным счетчикам =================
+class LinearSearchBaseline:
+    """Линейное сканирование корпуса: документы токенизируются один раз,
+    но каждый запрос по-прежнему проходит по всем документам.
+
+    Отличие от naive_search: там токенизация всех документов выполняется
+    заново на каждый запрос, поэтому сравнение с индексом измеряет ещё и
+    экономию на повторной токенизации. Этот baseline нужен, чтобы отделить
+    выигрыш собственно от инвертированного индекса.
+    """
+
+    def __init__(self, docs: Dict[str, str], use_stemming: bool = True):
+        self.use_stemming = use_stemming
+        self.N = len(docs)
+        self.counts = {d: Counter(tokenize(text, use_stemming))
+                       for d, text in docs.items()}
+        self.df: Counter = Counter()
+        for c in self.counts.values():
+            self.df.update(c.keys())
+        self.idf = {t: math.log((1 + self.N) / (1 + df)) + 1.0
+                    for t, df in self.df.items()}
+        self.norms = {}
+        for d, c in self.counts.items():
+            self.norms[d] = math.sqrt(sum(
+                (InvertedIndex.tf_weight(n) * self.idf[t]) ** 2
+                for t, n in c.items()))
+
+    def search(self, query: str, top_n: int = 10) -> Result:
+        q = Counter(tokenize(query, self.use_stemming))
+        qw = {t: InvertedIndex.tf_weight(c) * self.idf[t]
+              for t, c in q.items() if t in self.idf}
+        if not qw:
+            return []
+        qnorm = math.sqrt(sum(w * w for w in qw.values()))
+        res = []
+        for d, c in self.counts.items():
+            dot = sum(w * InvertedIndex.tf_weight(c[t]) * self.idf[t]
+                      for t, w in qw.items() if c[t])
+            if dot:
+                norm = self.norms[d] or 1.0
+                res.append((d, dot / (qnorm * norm)))
+        res.sort(key=lambda x: (-x[1], x[0]))
+        return res[:top_n] if top_n else res
+
+
 # ================= Бенчмарк =================
+def _same_results(a: Result, b: Result) -> bool:
+    """Совпадают ли документы и веса (с точностью до порядка вычислений)."""
+    if [d for d, _ in a] != [d for d, _ in b]:
+        return False
+    return all(abs(x[1] - y[1]) < 1e-9 for x, y in zip(a, b))
+
+
 def benchmark(index: InvertedIndex, docs: Dict[str, str], queries: List[str],
-              top_n: int = 10, runs: int = 5) -> List[dict]:
+              top_n: int = 10, runs: int = 5, warmup: int = 2,
+              baseline: Optional[LinearSearchBaseline] = None) -> List[dict]:
+    """Сравнить три режима поиска.
+
+    indexed    — поиск по posting-спискам;
+    linear_pre — линейный проход, корпус токенизирован заранее;
+    linear_raw — линейный проход с повторной токенизацией (naive_search).
+
+    Возвращает по запросу медианы времени и ускорения. `warmup` — прогревочные
+    прогоны, которые не учитываются (кэши, импорт, первый вызов).
+    """
+    runs = max(1, runs)
+    warmup = max(0, warmup)
+    base = baseline or LinearSearchBaseline(docs, index.use_stemming)
     out = []
     for q in queries:
-        ti, tn = [], []
+        for _ in range(warmup):
+            search_tfidf(index, q, top_n)
+            base.search(q, top_n)
+            naive_search(docs, q, top_n, index.use_stemming)
+
+        ti, tp, tr = [], [], []
+        same_pre = same_raw = True
         for _ in range(runs):
-            t0 = time.perf_counter(); r1 = search_tfidf(index, q, top_n)
-            t1 = time.perf_counter(); r2 = naive_search(docs, q, top_n, index.use_stemming)
+            t0 = time.perf_counter()
+            r_idx = search_tfidf(index, q, top_n)
+            t1 = time.perf_counter()
+            r_pre = base.search(q, top_n)
             t2 = time.perf_counter()
-            ti.append(t1 - t0); tn.append(t2 - t1)
-        same = [d for d, _ in r1] == [d for d, _ in r2] or \
-            (len(r1) == len(r2) and
-             all(abs(a[1] - b[1]) < 1e-9 for a, b in zip(r1, r2)))
-        mi, mn = statistics.median(ti), statistics.median(tn)
-        out.append({"query": q, "indexed": mi, "naive": mn,
-                    "speedup": mn / max(mi, 1e-9), "same_results": same})
+            r_raw = naive_search(docs, q, top_n, index.use_stemming)
+            t3 = time.perf_counter()
+
+            ti.append(t1 - t0)
+            tp.append(t2 - t1)
+            tr.append(t3 - t2)
+            same_pre = same_pre and _same_results(r_idx, r_pre)
+            same_raw = same_raw and _same_results(r_idx, r_raw)
+
+        mi, mp, mr = (statistics.median(ti), statistics.median(tp),
+                      statistics.median(tr))
+        out.append({
+            "query": q,
+            "indexed": mi,
+            "linear_pre": mp,
+            "linear_raw": mr,
+            "speedup_pre": mp / max(mi, 1e-9),
+            "speedup_raw": mr / max(mi, 1e-9),
+            "same_pre": same_pre,
+            "same_raw": same_raw,
+            "stdev_indexed": statistics.pstdev(ti),
+            "stdev_linear_pre": statistics.pstdev(tp),
+            "stdev_linear_raw": statistics.pstdev(tr),
+            # обратная совместимость со старым API
+            "naive": mr,
+            "speedup": mr / max(mi, 1e-9),
+            "same_results": same_raw,
+        })
     return out

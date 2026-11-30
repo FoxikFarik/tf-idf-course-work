@@ -1,0 +1,3216 @@
+{
+  "source": "Русская Википедия",
+  "backend": "huggingface",
+  "dataset": "wikimedia/wikipedia",
+  "config": "20231101.ru",
+  "documents_requested": 400,
+  "min_chars": 500,
+  "max_chars": 8000,
+  "retrieved": "2026-11-30",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "documents": 400,
+  "note": "Тексты статей распространяются по лицензии CC BY-SA 4.0; при использовании нужна ссылка на источник и указание лицензии.",
+  "documents_meta": [
+    {
+      "file": "Туров.txt",
+      "pageid": "57827",
+      "title": "Туров",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%80%D0%BE%D0%B2",
+      "chars": 7904
+    },
+    {
+      "file": "Слоним.txt",
+      "pageid": "57828",
+      "title": "Слоним",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BB%D0%BE%D0%BD%D0%B8%D0%BC",
+      "chars": 7951
+    },
+    {
+      "file": "Быхов.txt",
+      "pageid": "57829",
+      "title": "Быхов",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%8B%D1%85%D0%BE%D0%B2",
+      "chars": 7930
+    },
+    {
+      "file": "Солигорск.txt",
+      "pageid": "57830",
+      "title": "Солигорск",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BB%D0%B8%D0%B3%D0%BE%D1%80%D1%81%D0%BA",
+      "chars": 7893
+    },
+    {
+      "file": "Полтава.txt",
+      "pageid": "57833",
+      "title": "Полтава",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%82%D0%B0%D0%B2%D0%B0",
+      "chars": 7929
+    },
+    {
+      "file": "Плесецк_(космодром).txt",
+      "pageid": "57842",
+      "title": "Плесецк (космодром)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B5%D1%81%D0%B5%D1%86%D0%BA%20%28%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%B4%D1%80%D0%BE%D0%BC%29",
+      "chars": 7976
+    },
+    {
+      "file": "Осы.txt",
+      "pageid": "57844",
+      "title": "Осы",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D1%8B",
+      "chars": 3776
+    },
+    {
+      "file": "Апория.txt",
+      "pageid": "57845",
+      "title": "Апория",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BF%D0%BE%D1%80%D0%B8%D1%8F",
+      "chars": 1341
+    },
+    {
+      "file": "Борисов-Мусатов,_Виктор_Эльпидифорович.txt",
+      "pageid": "57847",
+      "title": "Борисов-Мусатов, Виктор Эльпидифорович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B2-%D0%9C%D1%83%D1%81%D0%B0%D1%82%D0%BE%D0%B2%2C%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%20%D0%AD%D0%BB%D1%8C%D0%BF%D0%B8%D0%B4%D0%B8%D1%84%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 5949
+    },
+    {
+      "file": "Науменко,_Майк.txt",
+      "pageid": "57853",
+      "title": "Науменко, Майк",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%83%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE%2C%20%D0%9C%D0%B0%D0%B9%D0%BA",
+      "chars": 7965
+    },
+    {
+      "file": "Кастаньеты.txt",
+      "pageid": "57856",
+      "title": "Кастаньеты",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D1%8C%D0%B5%D1%82%D1%8B",
+      "chars": 2840
+    },
+    {
+      "file": "Круговой_многочлен.txt",
+      "pageid": "57857",
+      "title": "Круговой многочлен",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%83%D0%B3%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D1%87%D0%BB%D0%B5%D0%BD",
+      "chars": 2679
+    },
+    {
+      "file": "Мера_Жордана.txt",
+      "pageid": "57860",
+      "title": "Мера Жордана",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D0%B0%20%D0%96%D0%BE%D1%80%D0%B4%D0%B0%D0%BD%D0%B0",
+      "chars": 2087
+    },
+    {
+      "file": "Евклидово_поле.txt",
+      "pageid": "57861",
+      "title": "Евклидово поле",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D0%BA%D0%BB%D0%B8%D0%B4%D0%BE%D0%B2%D0%BE%20%D0%BF%D0%BE%D0%BB%D0%B5",
+      "chars": 506
+    },
+    {
+      "file": "Преобразование_Мёбиуса.txt",
+      "pageid": "57862",
+      "title": "Преобразование Мёбиуса",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%9C%D1%91%D0%B1%D0%B8%D1%83%D1%81%D0%B0",
+      "chars": 4943
+    },
+    {
+      "file": "Никон_(патриарх_Московский).txt",
+      "pageid": "57863",
+      "title": "Никон (патриарх Московский)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%BE%D0%BD%20%28%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%B0%D1%80%D1%85%20%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29",
+      "chars": 7899
+    },
+    {
+      "file": "Дайдо.txt",
+      "pageid": "57864",
+      "title": "Дайдо",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%B9%D0%B4%D0%BE",
+      "chars": 6358
+    },
+    {
+      "file": "Поглощающий_элемент.txt",
+      "pageid": "57881",
+      "title": "Поглощающий элемент",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B3%D0%BB%D0%BE%D1%89%D0%B0%D1%8E%D1%89%D0%B8%D0%B9%20%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
+      "chars": 738
+    },
+    {
+      "file": "Баал-Шем-Тов.txt",
+      "pageid": "101464",
+      "title": "Баал-Шем-Тов",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B0%D0%BB-%D0%A8%D0%B5%D0%BC-%D0%A2%D0%BE%D0%B2",
+      "chars": 6991
+    },
+    {
+      "file": "Хаттуса.txt",
+      "pageid": "101485",
+      "title": "Хаттуса",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D1%82%D1%82%D1%83%D1%81%D0%B0",
+      "chars": 3910
+    },
+    {
+      "file": "Горьковское_(Ленинградская_область).txt",
+      "pageid": "101511",
+      "title": "Горьковское (Ленинградская область)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5%20%28%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "chars": 2358
+    },
+    {
+      "file": "Павсаний_(географ).txt",
+      "pageid": "101515",
+      "title": "Павсаний (географ)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B2%D1%81%D0%B0%D0%BD%D0%B8%D0%B9%20%28%D0%B3%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%29",
+      "chars": 2875
+    },
+    {
+      "file": "Кирилловское_(Ленинградская_область).txt",
+      "pageid": "101516",
+      "title": "Кирилловское (Ленинградская область)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5%20%28%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "chars": 3937
+    },
+    {
+      "file": "Ракетные_войска_стратегического_назначения_Российской_Федерации.txt",
+      "pageid": "101524",
+      "title": "Ракетные войска стратегического назначения Российской Федерации",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BA%D0%B5%D1%82%D0%BD%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%B9%D1%81%D0%BA%D0%B0%20%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8",
+      "chars": 7917
+    },
+    {
+      "file": "Санаин.txt",
+      "pageid": "101528",
+      "title": "Санаин",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD%D0%B0%D0%B8%D0%BD",
+      "chars": 7973
+    },
+    {
+      "file": "Клеточное_ядро.txt",
+      "pageid": "101533",
+      "title": "Клеточное ядро",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5%20%D1%8F%D0%B4%D1%80%D0%BE",
+      "chars": 7896
+    },
+    {
+      "file": "Мертуть.txt",
+      "pageid": "101534",
+      "title": "Мертуть",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D1%82%D1%83%D1%82%D1%8C",
+      "chars": 4619
+    },
+    {
+      "file": "Ливрага,_Хорхе_Анхель.txt",
+      "pageid": "101535",
+      "title": "Ливрага, Хорхе Анхель",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B2%D1%80%D0%B0%D0%B3%D0%B0%2C%20%D0%A5%D0%BE%D1%80%D1%85%D0%B5%20%D0%90%D0%BD%D1%85%D0%B5%D0%BB%D1%8C",
+      "chars": 4425
+    },
+    {
+      "file": "Пулевая_стрельба.txt",
+      "pageid": "101538",
+      "title": "Пулевая стрельба",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F%20%D1%81%D1%82%D1%80%D0%B5%D0%BB%D1%8C%D0%B1%D0%B0",
+      "chars": 7409
+    },
+    {
+      "file": "Австроазиатские_языки.txt",
+      "pageid": "101541",
+      "title": "Австроазиатские языки",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%81%D1%82%D1%80%D0%BE%D0%B0%D0%B7%D0%B8%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D0%B5%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%B8",
+      "chars": 7939
+    },
+    {
+      "file": "Сент-Китс_и_Невис.txt",
+      "pageid": "101549",
+      "title": "Сент-Китс и Невис",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BD%D1%82-%D0%9A%D0%B8%D1%82%D1%81%20%D0%B8%20%D0%9D%D0%B5%D0%B2%D0%B8%D1%81",
+      "chars": 7927
+    },
+    {
+      "file": "Османтус_разнолистный.txt",
+      "pageid": "101551",
+      "title": "Османтус разнолистный",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%BC%D0%B0%D0%BD%D1%82%D1%83%D1%81%20%D1%80%D0%B0%D0%B7%D0%BD%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D1%8B%D0%B9",
+      "chars": 877
+    },
+    {
+      "file": "Заяц_(созвездие).txt",
+      "pageid": "101554",
+      "title": "Заяц (созвездие)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D1%8F%D1%86%20%28%D1%81%D0%BE%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B8%D0%B5%29",
+      "chars": 2175
+    },
+    {
+      "file": "Фредди_Меркьюри.txt",
+      "pageid": "101560",
+      "title": "Фредди Меркьюри",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B5%D0%B4%D0%B4%D0%B8%20%D0%9C%D0%B5%D1%80%D0%BA%D1%8C%D1%8E%D1%80%D0%B8",
+      "chars": 7932
+    },
+    {
+      "file": "Жер_(департамент).txt",
+      "pageid": "101564",
+      "title": "Жер (департамент)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D1%80%20%28%D0%B4%D0%B5%D0%BF%D0%B0%D1%80%D1%82%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%29",
+      "chars": 1981
+    },
+    {
+      "file": "Гимн_Молдавской_ССР.txt",
+      "pageid": "101570",
+      "title": "Гимн Молдавской ССР",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BC%D0%BD%20%D0%9C%D0%BE%D0%BB%D0%B4%D0%B0%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A1%D0%A1%D0%A0",
+      "chars": 2379
+    },
+    {
+      "file": "Новошахтинск.txt",
+      "pageid": "195365",
+      "title": "Новошахтинск",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D1%88%D0%B0%D1%85%D1%82%D0%B8%D0%BD%D1%81%D0%BA",
+      "chars": 7921
+    },
+    {
+      "file": "Бальдунг,_Ханс.txt",
+      "pageid": "195371",
+      "title": "Бальдунг, Ханс",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D1%8C%D0%B4%D1%83%D0%BD%D0%B3%2C%20%D0%A5%D0%B0%D0%BD%D1%81",
+      "chars": 1765
+    },
+    {
+      "file": "Йог-Сотот.txt",
+      "pageid": "195387",
+      "title": "Йог-Сотот",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%99%D0%BE%D0%B3-%D0%A1%D0%BE%D1%82%D0%BE%D1%82",
+      "chars": 7469
+    },
+    {
+      "file": "Электроскоп.txt",
+      "pageid": "195392",
+      "title": "Электроскоп",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D0%BA%D0%BE%D0%BF",
+      "chars": 1422
+    },
+    {
+      "file": "Мицелий.txt",
+      "pageid": "195430",
+      "title": "Мицелий",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%86%D0%B5%D0%BB%D0%B8%D0%B9",
+      "chars": 2493
+    },
+    {
+      "file": "Волжская_(станция_метро).txt",
+      "pageid": "195433",
+      "title": "Волжская (станция метро)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%20%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
+      "chars": 3381
+    },
+    {
+      "file": "Ортодромия.txt",
+      "pageid": "195434",
+      "title": "Ортодромия",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D1%82%D0%BE%D0%B4%D1%80%D0%BE%D0%BC%D0%B8%D1%8F",
+      "chars": 1894
+    },
+    {
+      "file": "Чосон_Вимана.txt",
+      "pageid": "195436",
+      "title": "Чосон Вимана",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BE%D1%81%D0%BE%D0%BD%20%D0%92%D0%B8%D0%BC%D0%B0%D0%BD%D0%B0",
+      "chars": 1196
+    },
+    {
+      "file": "Транспорт_в_Бурунди.txt",
+      "pageid": "195440",
+      "title": "Транспорт в Бурунди",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%B2%20%D0%91%D1%83%D1%80%D1%83%D0%BD%D0%B4%D0%B8",
+      "chars": 510
+    },
+    {
+      "file": "Академгородок.txt",
+      "pageid": "195450",
+      "title": "Академгородок",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D0%BA",
+      "chars": 590
+    },
+    {
+      "file": "Исторический_словарь_по_философии.txt",
+      "pageid": "195454",
+      "title": "Исторический словарь по философии",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C%20%D0%BF%D0%BE%20%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D0%B8",
+      "chars": 1192
+    },
+    {
+      "file": "Петровско-Разумовское.txt",
+      "pageid": "195455",
+      "title": "Петровско-Разумовское",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE-%D0%A0%D0%B0%D0%B7%D1%83%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5",
+      "chars": 909
+    },
+    {
+      "file": "Некрасов,_Юрий_Клавдиевич.txt",
+      "pageid": "195456",
+      "title": "Некрасов, Юрий Клавдиевич",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%2C%20%D0%AE%D1%80%D0%B8%D0%B9%20%D0%9A%D0%BB%D0%B0%D0%B2%D0%B4%D0%B8%D0%B5%D0%B2%D0%B8%D1%87",
+      "chars": 5259
+    },
+    {
+      "file": "Беар,_Эмманюэль.txt",
+      "pageid": "195459",
+      "title": "Беар, Эмманюэль",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B0%D1%80%2C%20%D0%AD%D0%BC%D0%BC%D0%B0%D0%BD%D1%8E%D1%8D%D0%BB%D1%8C",
+      "chars": 3255
+    },
+    {
+      "file": "Толстой,_Дмитрий_Андреевич.txt",
+      "pageid": "195464",
+      "title": "Толстой, Дмитрий Андреевич",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%2C%20%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9%20%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D0%B8%D1%87",
+      "chars": 7931
+    },
+    {
+      "file": "Вексельберг,_Виктор_Феликсович.txt",
+      "pageid": "195467",
+      "title": "Вексельберг, Виктор Феликсович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BA%D1%81%D0%B5%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D0%B3%2C%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%20%D0%A4%D0%B5%D0%BB%D0%B8%D0%BA%D1%81%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 7963
+    },
+    {
+      "file": "Чосон_Киджа.txt",
+      "pageid": "195475",
+      "title": "Чосон Киджа",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BE%D1%81%D0%BE%D0%BD%20%D0%9A%D0%B8%D0%B4%D0%B6%D0%B0",
+      "chars": 718
+    },
+    {
+      "file": "Глосса.txt",
+      "pageid": "195478",
+      "title": "Глосса",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BB%D0%BE%D1%81%D1%81%D0%B0",
+      "chars": 1903
+    },
+    {
+      "file": "Ропп.txt",
+      "pageid": "437530",
+      "title": "Ропп",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%BF%D0%BF",
+      "chars": 1493
+    },
+    {
+      "file": "Россель.txt",
+      "pageid": "437538",
+      "title": "Россель",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%81%D0%B5%D0%BB%D1%8C",
+      "chars": 599
+    },
+    {
+      "file": "Росалес.txt",
+      "pageid": "437550",
+      "title": "Росалес",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D0%B0%D0%BB%D0%B5%D1%81",
+      "chars": 510
+    },
+    {
+      "file": "Ростоцкий.txt",
+      "pageid": "437569",
+      "title": "Ростоцкий",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D1%86%D0%BA%D0%B8%D0%B9",
+      "chars": 1125
+    },
+    {
+      "file": "Ротшильд.txt",
+      "pageid": "437592",
+      "title": "Ротшильд",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%82%D1%88%D0%B8%D0%BB%D1%8C%D0%B4",
+      "chars": 2646
+    },
+    {
+      "file": "Роу.txt",
+      "pageid": "437599",
+      "title": "Роу",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%83",
+      "chars": 1485
+    },
+    {
+      "file": "Зульцбах-Розенберг.txt",
+      "pageid": "561258",
+      "title": "Зульцбах-Розенберг",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%97%D1%83%D0%BB%D1%8C%D1%86%D0%B1%D0%B0%D1%85-%D0%A0%D0%BE%D0%B7%D0%B5%D0%BD%D0%B1%D0%B5%D1%80%D0%B3",
+      "chars": 6460
+    },
+    {
+      "file": "Этцельванг.txt",
+      "pageid": "561263",
+      "title": "Этцельванг",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%82%D1%86%D0%B5%D0%BB%D1%8C%D0%B2%D0%B0%D0%BD%D0%B3",
+      "chars": 3026
+    },
+    {
+      "file": "Зинцинг.txt",
+      "pageid": "561278",
+      "title": "Зинцинг",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B8%D0%BD%D1%86%D0%B8%D0%BD%D0%B3",
+      "chars": 521
+    },
+    {
+      "file": "Экспорт_революции.txt",
+      "pageid": "667420",
+      "title": "Экспорт революции",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%B8",
+      "chars": 7931
+    },
+    {
+      "file": "Кравченко,_Татьяна_Эдуардовна.txt",
+      "pageid": "667426",
+      "title": "Кравченко, Татьяна Эдуардовна",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE%2C%20%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0%20%D0%AD%D0%B4%D1%83%D0%B0%D1%80%D0%B4%D0%BE%D0%B2%D0%BD%D0%B0",
+      "chars": 5913
+    },
+    {
+      "file": "МультFильмы.txt",
+      "pageid": "667435",
+      "title": "МультFильмы",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%BB%D1%8C%D1%82F%D0%B8%D0%BB%D1%8C%D0%BC%D1%8B",
+      "chars": 3685
+    },
+    {
+      "file": "International_Rectifier.txt",
+      "pageid": "667436",
+      "title": "International Rectifier",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/International%20Rectifier",
+      "chars": 2481
+    },
+    {
+      "file": "Карасевка_(Ленинградская_область).txt",
+      "pageid": "667442",
+      "title": "Карасевка (Ленинградская область)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B0%D1%81%D0%B5%D0%B2%D0%BA%D0%B0%20%28%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "chars": 1147
+    },
+    {
+      "file": "Карповка.txt",
+      "pageid": "667455",
+      "title": "Карповка",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BF%D0%BE%D0%B2%D0%BA%D0%B0",
+      "chars": 2978
+    },
+    {
+      "file": "Карповка_(Ленинградская_область).txt",
+      "pageid": "667459",
+      "title": "Карповка (Ленинградская область)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BF%D0%BE%D0%B2%D0%BA%D0%B0%20%28%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "chars": 1270
+    },
+    {
+      "file": "Терваярви.txt",
+      "pageid": "667463",
+      "title": "Терваярви",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%B2%D0%B0%D1%8F%D1%80%D0%B2%D0%B8",
+      "chars": 541
+    },
+    {
+      "file": "Моту_(атолл).txt",
+      "pageid": "667467",
+      "title": "Моту (атолл)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%82%D1%83%20%28%D0%B0%D1%82%D0%BE%D0%BB%D0%BB%29",
+      "chars": 852
+    },
+    {
+      "file": "Винниковское_озеро.txt",
+      "pageid": "667470",
+      "title": "Винниковское озеро",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B7%D0%B5%D1%80%D0%BE",
+      "chars": 500
+    },
+    {
+      "file": "Кармалита,_Светлана_Игоревна.txt",
+      "pageid": "667478",
+      "title": "Кармалита, Светлана Игоревна",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BC%D0%B0%D0%BB%D0%B8%D1%82%D0%B0%2C%20%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D0%B0%D0%BD%D0%B0%20%D0%98%D0%B3%D0%BE%D1%80%D0%B5%D0%B2%D0%BD%D0%B0",
+      "chars": 2886
+    },
+    {
+      "file": "Дзюба.txt",
+      "pageid": "667482",
+      "title": "Дзюба",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B7%D1%8E%D0%B1%D0%B0",
+      "chars": 1559
+    },
+    {
+      "file": "Страна_(фильм).txt",
+      "pageid": "667484",
+      "title": "Страна (фильм)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B0%20%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29",
+      "chars": 1023
+    },
+    {
+      "file": "Колыбель_Ньютона.txt",
+      "pageid": "667486",
+      "title": "Колыбель Ньютона",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D1%8B%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%9D%D1%8C%D1%8E%D1%82%D0%BE%D0%BD%D0%B0",
+      "chars": 3101
+    },
+    {
+      "file": "Ткачёв,_Александр_Николаевич.txt",
+      "pageid": "667487",
+      "title": "Ткачёв, Александр Николаевич",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BA%D0%B0%D1%87%D1%91%D0%B2%2C%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
+      "chars": 7928
+    },
+    {
+      "file": "Никитский_монастырь_(Переславль-Залесский).txt",
+      "pageid": "667488",
+      "title": "Никитский монастырь (Переславль-Залесский)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C%20%28%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%BB%D0%B0%D0%B2%D0%BB%D1%8C-%D0%97%D0%B0%D0%BB%D0%B5%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29",
+      "chars": 7985
+    },
+    {
+      "file": "Правило_ко.txt",
+      "pageid": "667490",
+      "title": "Правило ко",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%20%D0%BA%D0%BE",
+      "chars": 7984
+    },
+    {
+      "file": "Квантовая_психология.txt",
+      "pageid": "830711",
+      "title": "Квантовая психология",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B2%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BF%D1%81%D0%B8%D1%85%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "chars": 3677
+    },
+    {
+      "file": "Tyrolean_Jet_Services.txt",
+      "pageid": "830781",
+      "title": "Tyrolean Jet Services",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Tyrolean%20Jet%20Services",
+      "chars": 502
+    },
+    {
+      "file": "TrueColor.txt",
+      "pageid": "830785",
+      "title": "TrueColor",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/TrueColor",
+      "chars": 1559
+    },
+    {
+      "file": "USS_Saratoga_(CV-3).txt",
+      "pageid": "830838",
+      "title": "USS Saratoga (CV-3)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/USS%20Saratoga%20%28CV-3%29",
+      "chars": 7953
+    },
+    {
+      "file": "Государственное_античное_собрание.txt",
+      "pageid": "831186",
+      "title": "Государственное античное собрание",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5",
+      "chars": 3786
+    },
+    {
+      "file": "Лазарев,_Александр.txt",
+      "pageid": "831192",
+      "title": "Лазарев, Александр",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%2C%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80",
+      "chars": 853
+    },
+    {
+      "file": "Мастер_(Доктор_Кто).txt",
+      "pageid": "831419",
+      "title": "Мастер (Доктор Кто)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%28%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80%20%D0%9A%D1%82%D0%BE%29",
+      "chars": 7920
+    },
+    {
+      "file": "Зубово.txt",
+      "pageid": "831498",
+      "title": "Зубово",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%97%D1%83%D0%B1%D0%BE%D0%B2%D0%BE",
+      "chars": 2562
+    },
+    {
+      "file": "Карьягдыоглы,_Джаббар.txt",
+      "pageid": "831509",
+      "title": "Карьягдыоглы, Джаббар",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%8C%D1%8F%D0%B3%D0%B4%D1%8B%D0%BE%D0%B3%D0%BB%D1%8B%2C%20%D0%94%D0%B6%D0%B0%D0%B1%D0%B1%D0%B0%D1%80",
+      "chars": 7775
+    },
+    {
+      "file": "Шушинский,_Сеид.txt",
+      "pageid": "831577",
+      "title": "Шушинский, Сеид",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%83%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%2C%20%D0%A1%D0%B5%D0%B8%D0%B4",
+      "chars": 1492
+    },
+    {
+      "file": "Thomas_Motor_Company.txt",
+      "pageid": "831586",
+      "title": "Thomas Motor Company",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Thomas%20Motor%20Company",
+      "chars": 891
+    },
+    {
+      "file": "Адигезалов,_Зульфи_Самед_оглы.txt",
+      "pageid": "831612",
+      "title": "Адигезалов, Зульфи Самед оглы",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4%D0%B8%D0%B3%D0%B5%D0%B7%D0%B0%D0%BB%D0%BE%D0%B2%2C%20%D0%97%D1%83%D0%BB%D1%8C%D1%84%D0%B8%20%D0%A1%D0%B0%D0%BC%D0%B5%D0%B4%20%D0%BE%D0%B3%D0%BB%D1%8B",
+      "chars": 1003
+    },
+    {
+      "file": "Одногорбый_верблюд.txt",
+      "pageid": "831637",
+      "title": "Одногорбый верблюд",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D0%B1%D1%8B%D0%B9%20%D0%B2%D0%B5%D1%80%D0%B1%D0%BB%D1%8E%D0%B4",
+      "chars": 7953
+    },
+    {
+      "file": "Хан_Шушинский.txt",
+      "pageid": "831666",
+      "title": "Хан Шушинский",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BD%20%D0%A8%D1%83%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9",
+      "chars": 1751
+    },
+    {
+      "file": "Рябцев,_Роман_Николаевич.txt",
+      "pageid": "831731",
+      "title": "Рябцев, Роман Николаевич",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B1%D1%86%D0%B5%D0%B2%2C%20%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
+      "chars": 3442
+    },
+    {
+      "file": "Волобуев,_Павел_Васильевич.txt",
+      "pageid": "1025747",
+      "title": "Волобуев, Павел Васильевич",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%BE%D0%B1%D1%83%D0%B5%D0%B2%2C%20%D0%9F%D0%B0%D0%B2%D0%B5%D0%BB%20%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+      "chars": 5277
+    },
+    {
+      "file": "Кировская_областная_библиотека_имени_А._И._Герцена.txt",
+      "pageid": "1025750",
+      "title": "Кировская областная библиотека имени А. И. Герцена",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%90.%20%D0%98.%20%D0%93%D0%B5%D1%80%D1%86%D0%B5%D0%BD%D0%B0",
+      "chars": 7914
+    },
+    {
+      "file": "Сестрички_Либерти.txt",
+      "pageid": "1025761",
+      "title": "Сестрички Либерти",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%81%D1%82%D1%80%D0%B8%D1%87%D0%BA%D0%B8%20%D0%9B%D0%B8%D0%B1%D0%B5%D1%80%D1%82%D0%B8",
+      "chars": 2549
+    },
+    {
+      "file": "Беларусбанк.txt",
+      "pageid": "1025767",
+      "title": "Беларусбанк",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%B1%D0%B0%D0%BD%D0%BA",
+      "chars": 7956
+    },
+    {
+      "file": "Call_to_Power_II.txt",
+      "pageid": "1025785",
+      "title": "Call to Power II",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Call%20to%20Power%20II",
+      "chars": 852
+    },
+    {
+      "file": "Фам_Туан.txt",
+      "pageid": "1025809",
+      "title": "Фам Туан",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%BC%20%D0%A2%D1%83%D0%B0%D0%BD",
+      "chars": 2340
+    },
+    {
+      "file": "Камчатская_краевая_научная_библиотека_имени_С._П._Крашенинникова.txt",
+      "pageid": "1025816",
+      "title": "Камчатская краевая научная библиотека имени С. П. Крашенинникова",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BC%D1%87%D0%B0%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D1%80%D0%B0%D0%B5%D0%B2%D0%B0%D1%8F%20%D0%BD%D0%B0%D1%83%D1%87%D0%BD%D0%B0%D1%8F%20%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%A1.%20%D0%9F.%20%D0%9A%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0",
+      "chars": 3072
+    },
+    {
+      "file": "В_царстве_фей.txt",
+      "pageid": "1025820",
+      "title": "В царстве фей",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%20%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%20%D1%84%D0%B5%D0%B9",
+      "chars": 904
+    },
+    {
+      "file": "Социалистическая_рабочая_партия.txt",
+      "pageid": "1025825",
+      "title": "Социалистическая рабочая партия",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B0%D1%8F%20%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F",
+      "chars": 721
+    },
+    {
+      "file": "Рескрипт.txt",
+      "pageid": "1025827",
+      "title": "Рескрипт",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82",
+      "chars": 2437
+    },
+    {
+      "file": "Олек.txt",
+      "pageid": "1025830",
+      "title": "Олек",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B5%D0%BA",
+      "chars": 7949
+    },
+    {
+      "file": "Война_за_независимость_Эритреи.txt",
+      "pageid": "1025831",
+      "title": "Война за независимость Эритреи",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B9%D0%BD%D0%B0%20%D0%B7%D0%B0%20%D0%BD%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%D0%AD%D1%80%D0%B8%D1%82%D1%80%D0%B5%D0%B8",
+      "chars": 6097
+    },
+    {
+      "file": "Миу-Миу.txt",
+      "pageid": "1025835",
+      "title": "Миу-Миу",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%83-%D0%9C%D0%B8%D1%83",
+      "chars": 3216
+    },
+    {
+      "file": "Ганфштенгль,_Мария.txt",
+      "pageid": "1025836",
+      "title": "Ганфштенгль, Мария",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BD%D1%84%D1%88%D1%82%D0%B5%D0%BD%D0%B3%D0%BB%D1%8C%2C%20%D0%9C%D0%B0%D1%80%D0%B8%D1%8F",
+      "chars": 910
+    },
+    {
+      "file": "Туннель_под_Ла-Маншем,_или_Франко-английский_кошмар.txt",
+      "pageid": "1025841",
+      "title": "Туннель под Ла-Маншем, или Франко-английский кошмар",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20%D0%BF%D0%BE%D0%B4%20%D0%9B%D0%B0-%D0%9C%D0%B0%D0%BD%D1%88%D0%B5%D0%BC%2C%20%D0%B8%D0%BB%D0%B8%20%D0%A4%D1%80%D0%B0%D0%BD%D0%BA%D0%BE-%D0%B0%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D1%88%D0%BC%D0%B0%D1%80",
+      "chars": 812
+    },
+    {
+      "file": "Сажина.txt",
+      "pageid": "1025844",
+      "title": "Сажина",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0",
+      "chars": 688
+    },
+    {
+      "file": "S_Щита.txt",
+      "pageid": "1025853",
+      "title": "S Щита",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/S%20%D0%A9%D0%B8%D1%82%D0%B0",
+      "chars": 1056
+    },
+    {
+      "file": "Ганфштенгль.txt",
+      "pageid": "1025859",
+      "title": "Ганфштенгль",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BD%D1%84%D1%88%D1%82%D0%B5%D0%BD%D0%B3%D0%BB%D1%8C",
+      "chars": 700
+    },
+    {
+      "file": "Лапшин,_Алексей_Алексеевич.txt",
+      "pageid": "1236059",
+      "title": "Лапшин, Алексей Алексеевич",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%BF%D1%88%D0%B8%D0%BD%2C%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D0%B8%D1%87",
+      "chars": 747
+    },
+    {
+      "file": "Мегино-Кангаласский_улус.txt",
+      "pageid": "1236065",
+      "title": "Мегино-Кангаласский улус",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B3%D0%B8%D0%BD%D0%BE-%D0%9A%D0%B0%D0%BD%D0%B3%D0%B0%D0%BB%D0%B0%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D1%83%D0%BB%D1%83%D1%81",
+      "chars": 5450
+    },
+    {
+      "file": "Секунда,_Шолом.txt",
+      "pageid": "1236073",
+      "title": "Секунда, Шолом",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BA%D1%83%D0%BD%D0%B4%D0%B0%2C%20%D0%A8%D0%BE%D0%BB%D0%BE%D0%BC",
+      "chars": 1236
+    },
+    {
+      "file": "Ранова.txt",
+      "pageid": "1236075",
+      "title": "Ранова",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0",
+      "chars": 2028
+    },
+    {
+      "file": "Наталья_Алексеевна_(великая_княжна).txt",
+      "pageid": "1236081",
+      "title": "Наталья Алексеевна (великая княжна)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%82%D0%B0%D0%BB%D1%8C%D1%8F%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D0%BD%D0%B0%20%28%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%BD%D1%8F%D0%B6%D0%BD%D0%B0%29",
+      "chars": 4420
+    },
+    {
+      "file": "Лезгистан.txt",
+      "pageid": "1236083",
+      "title": "Лезгистан",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B7%D0%B3%D0%B8%D1%81%D1%82%D0%B0%D0%BD",
+      "chars": 7969
+    },
+    {
+      "file": "Улица_Волгина_(Самара).txt",
+      "pageid": "1236084",
+      "title": "Улица Волгина (Самара)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D0%B8%D1%86%D0%B0%20%D0%92%D0%BE%D0%BB%D0%B3%D0%B8%D0%BD%D0%B0%20%28%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%29",
+      "chars": 2077
+    },
+    {
+      "file": "Мармыжи_(Советский_район).txt",
+      "pageid": "1236085",
+      "title": "Мармыжи (Советский район)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BC%D1%8B%D0%B6%D0%B8%20%28%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29",
+      "chars": 1110
+    },
+    {
+      "file": "Морроу,_Доретта.txt",
+      "pageid": "1236102",
+      "title": "Морроу, Доретта",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D1%80%D0%BE%D1%83%2C%20%D0%94%D0%BE%D1%80%D0%B5%D1%82%D1%82%D0%B0",
+      "chars": 648
+    },
+    {
+      "file": "Мулино.txt",
+      "pageid": "1236111",
+      "title": "Мулино",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%BB%D0%B8%D0%BD%D0%BE",
+      "chars": 682
+    },
+    {
+      "file": "Улица_Буянова_(Самара).txt",
+      "pageid": "1236114",
+      "title": "Улица Буянова (Самара)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D0%B8%D1%86%D0%B0%20%D0%91%D1%83%D1%8F%D0%BD%D0%BE%D0%B2%D0%B0%20%28%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%29",
+      "chars": 1742
+    },
+    {
+      "file": "G-Force_(альбом).txt",
+      "pageid": "1236134",
+      "title": "G-Force (альбом)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/G-Force%20%28%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC%29",
+      "chars": 1953
+    },
+    {
+      "file": "Corridors_of_Power.txt",
+      "pageid": "1236152",
+      "title": "Corridors of Power",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Corridors%20of%20Power",
+      "chars": 4390
+    },
+    {
+      "file": "Мулино_(деревня,_Нижегородская_область).txt",
+      "pageid": "1236153",
+      "title": "Мулино (деревня, Нижегородская область)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%BB%D0%B8%D0%BD%D0%BE%20%28%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F%2C%20%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "chars": 1062
+    },
+    {
+      "file": "Семья_Бонанно.txt",
+      "pageid": "1236158",
+      "title": "Семья Бонанно",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D1%8C%D1%8F%20%D0%91%D0%BE%D0%BD%D0%B0%D0%BD%D0%BD%D0%BE",
+      "chars": 7923
+    },
+    {
+      "file": "We_Want_Moore!.txt",
+      "pageid": "1236164",
+      "title": "We Want Moore!",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/We%20Want%20Moore%21",
+      "chars": 833
+    },
+    {
+      "file": "Полярная_экспедиция_Циглера.txt",
+      "pageid": "1301735",
+      "title": "Полярная экспедиция Циглера",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D1%8F%20%D0%A6%D0%B8%D0%B3%D0%BB%D0%B5%D1%80%D0%B0",
+      "chars": 4808
+    },
+    {
+      "file": "Золотая_бита.txt",
+      "pageid": "1301741",
+      "title": "Золотая бита",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F%20%D0%B1%D0%B8%D1%82%D0%B0",
+      "chars": 2010
+    },
+    {
+      "file": "Lurking_Fear.txt",
+      "pageid": "1301749",
+      "title": "Lurking Fear",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Lurking%20Fear",
+      "chars": 1034
+    },
+    {
+      "file": "Талампая.txt",
+      "pageid": "1301761",
+      "title": "Талампая",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0%D1%8F",
+      "chars": 1130
+    },
+    {
+      "file": "C_POSIX_library.txt",
+      "pageid": "1301763",
+      "title": "C POSIX library",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/C%20POSIX%20library",
+      "chars": 1178
+    },
+    {
+      "file": "Гусиное_(озеро,_Бурятия).txt",
+      "pageid": "1301765",
+      "title": "Гусиное (озеро, Бурятия)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%83%D1%81%D0%B8%D0%BD%D0%BE%D0%B5%20%28%D0%BE%D0%B7%D0%B5%D1%80%D0%BE%2C%20%D0%91%D1%83%D1%80%D1%8F%D1%82%D0%B8%D1%8F%29",
+      "chars": 4702
+    },
+    {
+      "file": "Военного_Ордена_13-й_драгунский_полк.txt",
+      "pageid": "1301767",
+      "title": "Военного Ордена 13-й драгунский полк",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%9E%D1%80%D0%B4%D0%B5%D0%BD%D0%B0%2013-%D0%B9%20%D0%B4%D1%80%D0%B0%D0%B3%D1%83%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BE%D0%BB%D0%BA",
+      "chars": 7999
+    },
+    {
+      "file": "Озургети.txt",
+      "pageid": "1301771",
+      "title": "Озургети",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B7%D1%83%D1%80%D0%B3%D0%B5%D1%82%D0%B8",
+      "chars": 2033
+    },
+    {
+      "file": "Грейт-Фолс.txt",
+      "pageid": "1301772",
+      "title": "Грейт-Фолс",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B5%D0%B9%D1%82-%D0%A4%D0%BE%D0%BB%D1%81",
+      "chars": 5419
+    },
+    {
+      "file": "Поезд_(фильм,_1964).txt",
+      "pageid": "1301773",
+      "title": "Поезд (фильм, 1964)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B5%D0%B7%D0%B4%20%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C%201964%29",
+      "chars": 7981
+    },
+    {
+      "file": "Шон_Пол.txt",
+      "pageid": "1301775",
+      "title": "Шон Пол",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%BE%D0%BD%20%D0%9F%D0%BE%D0%BB",
+      "chars": 7366
+    },
+    {
+      "file": "VT52.txt",
+      "pageid": "1301778",
+      "title": "VT52",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/VT52",
+      "chars": 1130
+    },
+    {
+      "file": "Тауфик-паша.txt",
+      "pageid": "1301779",
+      "title": "Тауфик-паша",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%83%D1%84%D0%B8%D0%BA-%D0%BF%D0%B0%D1%88%D0%B0",
+      "chars": 4442
+    },
+    {
+      "file": "Центрально-Казахстанская_нефтегазоносная_провинция.txt",
+      "pageid": "1301781",
+      "title": "Центрально-Казахстанская нефтегазоносная провинция",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE-%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BD%D0%B5%D1%84%D1%82%D0%B5%D0%B3%D0%B0%D0%B7%D0%BE%D0%BD%D0%BE%D1%81%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B8%D0%BD%D1%86%D0%B8%D1%8F",
+      "chars": 930
+    },
+    {
+      "file": "Углеводородный_радикал.txt",
+      "pageid": "1301784",
+      "title": "Углеводородный радикал",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B3%D0%BB%D0%B5%D0%B2%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B0%D0%B4%D0%B8%D0%BA%D0%B0%D0%BB",
+      "chars": 6790
+    },
+    {
+      "file": "Astra_4A.txt",
+      "pageid": "1301800",
+      "title": "Astra 4A",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Astra%204A",
+      "chars": 1579
+    },
+    {
+      "file": "Алиса_(княгиня_Антиохии).txt",
+      "pageid": "1301812",
+      "title": "Алиса (княгиня Антиохии)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B8%D1%81%D0%B0%20%28%D0%BA%D0%BD%D1%8F%D0%B3%D0%B8%D0%BD%D1%8F%20%D0%90%D0%BD%D1%82%D0%B8%D0%BE%D1%85%D0%B8%D0%B8%29",
+      "chars": 3272
+    },
+    {
+      "file": "Бокс-камера.txt",
+      "pageid": "1301816",
+      "title": "Бокс-камера",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BA%D1%81-%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D0%B0",
+      "chars": 2623
+    },
+    {
+      "file": "Ереван_(футбольный_клуб).txt",
+      "pageid": "1594592",
+      "title": "Ереван (футбольный клуб)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%95%D1%80%D0%B5%D0%B2%D0%B0%D0%BD%20%28%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BB%D1%83%D0%B1%29",
+      "chars": 2156
+    },
+    {
+      "file": "Гродненская_улица_(Москва).txt",
+      "pageid": "1594593",
+      "title": "Гродненская улица (Москва)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%BE%D0%B4%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%28%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
+      "chars": 3073
+    },
+    {
+      "file": "1-й_авиатехнический_арсенал_флота_в_Йокосуке.txt",
+      "pageid": "1594599",
+      "title": "1-й авиатехнический арсенал флота в Йокосуке",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/1-%D0%B9%20%D0%B0%D0%B2%D0%B8%D0%B0%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B0%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%20%D1%84%D0%BB%D0%BE%D1%82%D0%B0%20%D0%B2%20%D0%99%D0%BE%D0%BA%D0%BE%D1%81%D1%83%D0%BA%D0%B5",
+      "chars": 1322
+    },
+    {
+      "file": "Хубман,_Даниэль.txt",
+      "pageid": "1594600",
+      "title": "Хубман, Даниэль",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A5%D1%83%D0%B1%D0%BC%D0%B0%D0%BD%2C%20%D0%94%D0%B0%D0%BD%D0%B8%D1%8D%D0%BB%D1%8C",
+      "chars": 1985
+    },
+    {
+      "file": "Лихорадка_субботнего_вечера_(мюзикл).txt",
+      "pageid": "1594616",
+      "title": "Лихорадка субботнего вечера (мюзикл)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D1%85%D0%BE%D1%80%D0%B0%D0%B4%D0%BA%D0%B0%20%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B0%20%28%D0%BC%D1%8E%D0%B7%D0%B8%D0%BA%D0%BB%29",
+      "chars": 3222
+    },
+    {
+      "file": "Дверь_в_лето.txt",
+      "pageid": "1594618",
+      "title": "Дверь в лето",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D0%B5%D1%80%D1%8C%20%D0%B2%20%D0%BB%D0%B5%D1%82%D0%BE",
+      "chars": 6582
+    },
+    {
+      "file": "Ключ_и_дерево_фей.txt",
+      "pageid": "1594626",
+      "title": "Ключ и дерево фей",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D1%8E%D1%87%20%D0%B8%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%20%D1%84%D0%B5%D0%B9",
+      "chars": 3252
+    },
+    {
+      "file": "Красино.txt",
+      "pageid": "1594629",
+      "title": "Красино",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%BD%D0%BE",
+      "chars": 790
+    },
+    {
+      "file": "Мерц,_Матиас.txt",
+      "pageid": "1594630",
+      "title": "Мерц, Матиас",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D1%86%2C%20%D0%9C%D0%B0%D1%82%D0%B8%D0%B0%D1%81",
+      "chars": 537
+    },
+    {
+      "file": "Таупатия.txt",
+      "pageid": "1594634",
+      "title": "Таупатия",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%83%D0%BF%D0%B0%D1%82%D0%B8%D1%8F",
+      "chars": 532
+    },
+    {
+      "file": "Левига,_Руслан_Иванович.txt",
+      "pageid": "1594635",
+      "title": "Левига, Руслан Иванович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B2%D0%B8%D0%B3%D0%B0%2C%20%D0%A0%D1%83%D1%81%D0%BB%D0%B0%D0%BD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 1835
+    },
+    {
+      "file": "Стафф,_Ханне.txt",
+      "pageid": "1594645",
+      "title": "Стафф, Ханне",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%84%D1%84%2C%20%D0%A5%D0%B0%D0%BD%D0%BD%D0%B5",
+      "chars": 970
+    },
+    {
+      "file": "Съёмная_вышка.txt",
+      "pageid": "1594650",
+      "title": "Съёмная вышка",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%8A%D1%91%D0%BC%D0%BD%D0%B0%D1%8F%20%D0%B2%D1%8B%D1%88%D0%BA%D0%B0",
+      "chars": 2002
+    },
+    {
+      "file": "1-й_Силикатный_проезд.txt",
+      "pageid": "1594651",
+      "title": "1-й Силикатный проезд",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/1-%D0%B9%20%D0%A1%D0%B8%D0%BB%D0%B8%D0%BA%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4",
+      "chars": 1036
+    },
+    {
+      "file": "Башир_Хусейн_Неджефи.txt",
+      "pageid": "1594656",
+      "title": "Башир Хусейн Неджефи",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%88%D0%B8%D1%80%20%D0%A5%D1%83%D1%81%D0%B5%D0%B9%D0%BD%20%D0%9D%D0%B5%D0%B4%D0%B6%D0%B5%D1%84%D0%B8",
+      "chars": 581
+    },
+    {
+      "file": "Вахид_Хорасани.txt",
+      "pageid": "1594658",
+      "title": "Вахид Хорасани",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%85%D0%B8%D0%B4%20%D0%A5%D0%BE%D1%80%D0%B0%D1%81%D0%B0%D0%BD%D0%B8",
+      "chars": 808
+    },
+    {
+      "file": "Челядинский,_Артём_Викторович.txt",
+      "pageid": "1773303",
+      "title": "Челядинский, Артём Викторович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D1%8F%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%2C%20%D0%90%D1%80%D1%82%D1%91%D0%BC%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 2678
+    },
+    {
+      "file": "Тевено,_Лоран.txt",
+      "pageid": "1773305",
+      "title": "Тевено, Лоран",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B2%D0%B5%D0%BD%D0%BE%2C%20%D0%9B%D0%BE%D1%80%D0%B0%D0%BD",
+      "chars": 1286
+    },
+    {
+      "file": "Джеки_(автогонщик).txt",
+      "pageid": "1773306",
+      "title": "Джеки (автогонщик)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%BA%D0%B8%20%28%D0%B0%D0%B2%D1%82%D0%BE%D0%B3%D0%BE%D0%BD%D1%89%D0%B8%D0%BA%29",
+      "chars": 1241
+    },
+    {
+      "file": "Потапов,_Сергей_Александрович.txt",
+      "pageid": "1773311",
+      "title": "Потапов, Сергей Александрович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%82%D0%B0%D0%BF%D0%BE%D0%B2%2C%20%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 4804
+    },
+    {
+      "file": "Анохин,_Сергей_Григорьевич.txt",
+      "pageid": "1773322",
+      "title": "Анохин, Сергей Григорьевич",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%BE%D1%85%D0%B8%D0%BD%2C%20%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9%20%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+      "chars": 3229
+    },
+    {
+      "file": "Сингапурская_кошка.txt",
+      "pageid": "1773329",
+      "title": "Сингапурская кошка",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%BE%D1%88%D0%BA%D0%B0",
+      "chars": 4969
+    },
+    {
+      "file": "Паисий_Святогорец.txt",
+      "pageid": "1773330",
+      "title": "Паисий Святогорец",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B8%D1%81%D0%B8%D0%B9%20%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B3%D0%BE%D1%80%D0%B5%D1%86",
+      "chars": 7986
+    },
+    {
+      "file": "Гробница_князя_И.txt",
+      "pageid": "1773331",
+      "title": "Гробница князя И",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%BE%D0%B1%D0%BD%D0%B8%D1%86%D0%B0%20%D0%BA%D0%BD%D1%8F%D0%B7%D1%8F%20%D0%98",
+      "chars": 4653
+    },
+    {
+      "file": "ММР-06М.txt",
+      "pageid": "1773336",
+      "title": "ММР-06М",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%9C%D0%A0-06%D0%9C",
+      "chars": 2352
+    },
+    {
+      "file": "Баба_Си.txt",
+      "pageid": "1773341",
+      "title": "Баба Си",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B1%D0%B0%20%D0%A1%D0%B8",
+      "chars": 1576
+    },
+    {
+      "file": "Руднев,_Николай_Николаевич_(шахматист).txt",
+      "pageid": "1773360",
+      "title": "Руднев, Николай Николаевич (шахматист)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D0%B4%D0%BD%D0%B5%D0%B2%2C%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87%20%28%D1%88%D0%B0%D1%85%D0%BC%D0%B0%D1%82%D0%B8%D1%81%D1%82%29",
+      "chars": 593
+    },
+    {
+      "file": "Эскадренные_миноносцы_типа_S-113.txt",
+      "pageid": "1773365",
+      "title": "Эскадренные миноносцы типа S-113",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%81%D0%BA%D0%B0%D0%B4%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B8%D0%BD%D0%BE%D0%BD%D0%BE%D1%81%D1%86%D1%8B%20%D1%82%D0%B8%D0%BF%D0%B0%20S-113",
+      "chars": 4045
+    },
+    {
+      "file": "Саварен.txt",
+      "pageid": "1773370",
+      "title": "Саварен",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B2%D0%B0%D1%80%D0%B5%D0%BD",
+      "chars": 515
+    },
+    {
+      "file": "Улица_Муштари.txt",
+      "pageid": "1773371",
+      "title": "Улица Муштари",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9C%D1%83%D1%88%D1%82%D0%B0%D1%80%D0%B8",
+      "chars": 4884
+    },
+    {
+      "file": "Горец_перечный.txt",
+      "pageid": "1773372",
+      "title": "Горец перечный",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%B5%D1%86%20%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%BD%D1%8B%D0%B9",
+      "chars": 4992
+    },
+    {
+      "file": "Барвинок_травянистый.txt",
+      "pageid": "1773373",
+      "title": "Барвинок травянистый",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D0%B2%D0%B8%D0%BD%D0%BE%D0%BA%20%D1%82%D1%80%D0%B0%D0%B2%D1%8F%D0%BD%D0%B8%D1%81%D1%82%D1%8B%D0%B9",
+      "chars": 1671
+    },
+    {
+      "file": "Эскадренные_миноносцы_типа_S-152.txt",
+      "pageid": "1773374",
+      "title": "Эскадренные миноносцы типа S-152",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%81%D0%BA%D0%B0%D0%B4%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B8%D0%BD%D0%BE%D0%BD%D0%BE%D1%81%D1%86%D1%8B%20%D1%82%D0%B8%D0%BF%D0%B0%20S-152",
+      "chars": 835
+    },
+    {
+      "file": "Бактрийский_язык.txt",
+      "pageid": "1773376",
+      "title": "Бактрийский язык",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BA%D1%82%D1%80%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%20%D1%8F%D0%B7%D1%8B%D0%BA",
+      "chars": 1367
+    },
+    {
+      "file": "ММР-06_(ракета).txt",
+      "pageid": "1773377",
+      "title": "ММР-06 (ракета)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%9C%D0%A0-06%20%28%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D0%B0%29",
+      "chars": 1870
+    },
+    {
+      "file": "Диллингхем_(аэропорт).txt",
+      "pageid": "1939422",
+      "title": "Диллингхем (аэропорт)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BB%D0%BB%D0%B8%D0%BD%D0%B3%D1%85%D0%B5%D0%BC%20%28%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%29",
+      "chars": 825
+    },
+    {
+      "file": "Нерчинский_горный_округ.txt",
+      "pageid": "1939429",
+      "title": "Нерчинский горный округ",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B3%D0%BE%D1%80%D0%BD%D1%8B%D0%B9%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3",
+      "chars": 7949
+    },
+    {
+      "file": "Онлайн-страхование.txt",
+      "pageid": "1939435",
+      "title": "Онлайн-страхование",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "chars": 2831
+    },
+    {
+      "file": "Власов,_Василий_Захарович.txt",
+      "pageid": "1939438",
+      "title": "Власов, Василий Захарович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%81%D0%BE%D0%B2%2C%20%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9%20%D0%97%D0%B0%D1%85%D0%B0%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 7869
+    },
+    {
+      "file": "Храм_Трёх_Святителей_на_Кулишках.txt",
+      "pageid": "1939447",
+      "title": "Храм Трёх Святителей на Кулишках",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A5%D1%80%D0%B0%D0%BC%20%D0%A2%D1%80%D1%91%D1%85%20%D0%A1%D0%B2%D1%8F%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9%20%D0%BD%D0%B0%20%D0%9A%D1%83%D0%BB%D0%B8%D1%88%D0%BA%D0%B0%D1%85",
+      "chars": 6164
+    },
+    {
+      "file": "Дониган,_Дэн.txt",
+      "pageid": "1939452",
+      "title": "Дониган, Дэн",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BD%D0%B8%D0%B3%D0%B0%D0%BD%2C%20%D0%94%D1%8D%D0%BD",
+      "chars": 4151
+    },
+    {
+      "file": "One_If_by_Clam,_Two_If_by_Sea.txt",
+      "pageid": "1939460",
+      "title": "One If by Clam, Two If by Sea",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/One%20If%20by%20Clam%2C%20Two%20If%20by%20Sea",
+      "chars": 4721
+    },
+    {
+      "file": "Вперёд,_Бог,_вперёд_XII.txt",
+      "pageid": "1939462",
+      "title": "Вперёд, Бог, вперёд XII",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BF%D0%B5%D1%80%D1%91%D0%B4%2C%20%D0%91%D0%BE%D0%B3%2C%20%D0%B2%D0%BF%D0%B5%D1%80%D1%91%D0%B4%20XII",
+      "chars": 1295
+    },
+    {
+      "file": "Задача_о_двух_конвертах.txt",
+      "pageid": "1939466",
+      "title": "Задача о двух конвертах",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0%20%D0%BE%20%D0%B4%D0%B2%D1%83%D1%85%20%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B0%D1%85",
+      "chars": 7961
+    },
+    {
+      "file": "Марш,_Мэй.txt",
+      "pageid": "1939469",
+      "title": "Марш, Мэй",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%88%2C%20%D0%9C%D1%8D%D0%B9",
+      "chars": 2996
+    },
+    {
+      "file": "Layla_and_Other_Assorted_Love_Songs.txt",
+      "pageid": "1939480",
+      "title": "Layla and Other Assorted Love Songs",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Layla%20and%20Other%20Assorted%20Love%20Songs",
+      "chars": 4566
+    },
+    {
+      "file": "Полиция_Германии.txt",
+      "pageid": "1939481",
+      "title": "Полиция Германии",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D1%86%D0%B8%D1%8F%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D0%B8",
+      "chars": 7966
+    },
+    {
+      "file": "Салаирский_край.txt",
+      "pageid": "1939483",
+      "title": "Салаирский край",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BB%D0%B0%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D1%80%D0%B0%D0%B9",
+      "chars": 6032
+    },
+    {
+      "file": "Доне_Паро,_Джино.txt",
+      "pageid": "1939484",
+      "title": "Доне Паро, Джино",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BD%D0%B5%20%D0%9F%D0%B0%D1%80%D0%BE%2C%20%D0%94%D0%B6%D0%B8%D0%BD%D0%BE",
+      "chars": 1400
+    },
+    {
+      "file": "Отряд_атамана_Пунина.txt",
+      "pageid": "1939492",
+      "title": "Отряд атамана Пунина",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%82%D1%80%D1%8F%D0%B4%20%D0%B0%D1%82%D0%B0%D0%BC%D0%B0%D0%BD%D0%B0%20%D0%9F%D1%83%D0%BD%D0%B8%D0%BD%D0%B0",
+      "chars": 4611
+    },
+    {
+      "file": "Реверсия_(психология).txt",
+      "pageid": "1939505",
+      "title": "Реверсия (психология)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%20%28%D0%BF%D1%81%D0%B8%D1%85%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%29",
+      "chars": 1267
+    },
+    {
+      "file": "Лимацелла_клейкая.txt",
+      "pageid": "1939507",
+      "title": "Лимацелла клейкая",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BC%D0%B0%D1%86%D0%B5%D0%BB%D0%BB%D0%B0%20%D0%BA%D0%BB%D0%B5%D0%B9%D0%BA%D0%B0%D1%8F",
+      "chars": 1557
+    },
+    {
+      "file": "Nostra_Aetate.txt",
+      "pageid": "2060166",
+      "title": "Nostra Aetate",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Nostra%20Aetate",
+      "chars": 2329
+    },
+    {
+      "file": "Чудновский,_Самуил_Гдальевич.txt",
+      "pageid": "2060179",
+      "title": "Чудновский, Самуил Гдальевич",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%83%D0%B4%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%2C%20%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB%20%D0%93%D0%B4%D0%B0%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+      "chars": 2768
+    },
+    {
+      "file": "Бено-Юрт.txt",
+      "pageid": "2060180",
+      "title": "Бено-Юрт",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BD%D0%BE-%D0%AE%D1%80%D1%82",
+      "chars": 5684
+    },
+    {
+      "file": "Депок.txt",
+      "pageid": "2060192",
+      "title": "Депок",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BF%D0%BE%D0%BA",
+      "chars": 3401
+    },
+    {
+      "file": "Незабудочник_уральский.txt",
+      "pageid": "2060194",
+      "title": "Незабудочник уральский",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B7%D0%B0%D0%B1%D1%83%D0%B4%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9",
+      "chars": 1342
+    },
+    {
+      "file": "Квантовое_программирование.txt",
+      "pageid": "2060199",
+      "title": "Квантовое программирование",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B2%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "chars": 2795
+    },
+    {
+      "file": "Гинзбург,_Антон_Гилиарович.txt",
+      "pageid": "2060204",
+      "title": "Гинзбург, Антон Гилиарович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BD%D0%B7%D0%B1%D1%83%D1%80%D0%B3%2C%20%D0%90%D0%BD%D1%82%D0%BE%D0%BD%20%D0%93%D0%B8%D0%BB%D0%B8%D0%B0%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 894
+    },
+    {
+      "file": "Гемфиброзил.txt",
+      "pageid": "2060215",
+      "title": "Гемфиброзил",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BC%D1%84%D0%B8%D0%B1%D1%80%D0%BE%D0%B7%D0%B8%D0%BB",
+      "chars": 4045
+    },
+    {
+      "file": "Адамов,_Иван_Иванович.txt",
+      "pageid": "2060217",
+      "title": "Адамов, Иван Иванович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4%D0%B0%D0%BC%D0%BE%D0%B2%2C%20%D0%98%D0%B2%D0%B0%D0%BD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 1259
+    },
+    {
+      "file": "Еврейское_рукописное_письмо.txt",
+      "pageid": "2060218",
+      "title": "Еврейское рукописное письмо",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D1%80%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B5%20%D1%80%D1%83%D0%BA%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%BE%D0%B5%20%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%BE",
+      "chars": 952
+    },
+    {
+      "file": "Джулианова_(футбольный_клуб).txt",
+      "pageid": "2060228",
+      "title": "Джулианова (футбольный клуб)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D1%83%D0%BB%D0%B8%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%28%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BB%D1%83%D0%B1%29",
+      "chars": 532
+    },
+    {
+      "file": "Надсанье.txt",
+      "pageid": "2060229",
+      "title": "Надсанье",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B4%D1%81%D0%B0%D0%BD%D1%8C%D0%B5",
+      "chars": 1191
+    },
+    {
+      "file": "Кретек.txt",
+      "pageid": "2060230",
+      "title": "Кретек",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B5%D1%82%D0%B5%D0%BA",
+      "chars": 633
+    },
+    {
+      "file": "Concurrency_and_Coordination_Runtime.txt",
+      "pageid": "2060231",
+      "title": "Concurrency and Coordination Runtime",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Concurrency%20and%20Coordination%20Runtime",
+      "chars": 3442
+    },
+    {
+      "file": "Карл_Людвиг_Гольштейн-Бекский.txt",
+      "pageid": "2060235",
+      "title": "Карл Людвиг Гольштейн-Бекский",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BB%20%D0%9B%D1%8E%D0%B4%D0%B2%D0%B8%D0%B3%20%D0%93%D0%BE%D0%BB%D1%8C%D1%88%D1%82%D0%B5%D0%B9%D0%BD-%D0%91%D0%B5%D0%BA%D1%81%D0%BA%D0%B8%D0%B9",
+      "chars": 1480
+    },
+    {
+      "file": "Сорока-воровка_(фильм,_1958).txt",
+      "pageid": "2060245",
+      "title": "Сорока-воровка (фильм, 1958)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B0-%D0%B2%D0%BE%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C%201958%29",
+      "chars": 2267
+    },
+    {
+      "file": "Форд,_Шеррод.txt",
+      "pageid": "2060248",
+      "title": "Форд, Шеррод",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D0%B4%2C%20%D0%A8%D0%B5%D1%80%D1%80%D0%BE%D0%B4",
+      "chars": 946
+    },
+    {
+      "file": "Древогубец_круглолистный.txt",
+      "pageid": "2138969",
+      "title": "Древогубец круглолистный",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D0%B5%D0%B2%D0%BE%D0%B3%D1%83%D0%B1%D0%B5%D1%86%20%D0%BA%D1%80%D1%83%D0%B3%D0%BB%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D1%8B%D0%B9",
+      "chars": 1849
+    },
+    {
+      "file": "Выборгское_авиационное_техническое_училище_имени_маршала_Жаворонкова.txt",
+      "pageid": "2138970",
+      "title": "Выборгское авиационное техническое училище имени маршала Жаворонкова",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B5%20%D0%B0%D0%B2%D0%B8%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B5%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%BC%D0%B0%D1%80%D1%88%D0%B0%D0%BB%D0%B0%20%D0%96%D0%B0%D0%B2%D0%BE%D1%80%D0%BE%D0%BD%D0%BA%D0%BE%D0%B2%D0%B0",
+      "chars": 1661
+    },
+    {
+      "file": "1-я_танковая_бригада.txt",
+      "pageid": "2138977",
+      "title": "1-я танковая бригада",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/1-%D1%8F%20%D1%82%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B1%D1%80%D0%B8%D0%B3%D0%B0%D0%B4%D0%B0",
+      "chars": 813
+    },
+    {
+      "file": "Аавик,_Йоханнес.txt",
+      "pageid": "2138995",
+      "title": "Аавик, Йоханнес",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B0%D0%B2%D0%B8%D0%BA%2C%20%D0%99%D0%BE%D1%85%D0%B0%D0%BD%D0%BD%D0%B5%D1%81",
+      "chars": 2233
+    },
+    {
+      "file": "Принсепия_китайская.txt",
+      "pageid": "2138997",
+      "title": "Принсепия китайская",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BD%D1%81%D0%B5%D0%BF%D0%B8%D1%8F%20%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B0%D1%8F",
+      "chars": 2065
+    },
+    {
+      "file": "Суринов,_Александр_Евгеньевич.txt",
+      "pageid": "2139050",
+      "title": "Суринов, Александр Евгеньевич",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%80%D0%B8%D0%BD%D0%BE%D0%B2%2C%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%20%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+      "chars": 2079
+    },
+    {
+      "file": "Флаг_Дубровского_городского_поселения_(Ленинградская_область).txt",
+      "pageid": "2139326",
+      "title": "Флаг Дубровского городского поселения (Ленинградская область)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BB%D0%B0%D0%B3%20%D0%94%D1%83%D0%B1%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%28%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "chars": 3088
+    },
+    {
+      "file": "Сан-Франсиско-де-Кампече.txt",
+      "pageid": "2139445",
+      "title": "Сан-Франсиско-де-Кампече",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD-%D0%A4%D1%80%D0%B0%D0%BD%D1%81%D0%B8%D1%81%D0%BA%D0%BE-%D0%B4%D0%B5-%D0%9A%D0%B0%D0%BC%D0%BF%D0%B5%D1%87%D0%B5",
+      "chars": 3295
+    },
+    {
+      "file": "Союз_Аполлон_(марка_сигарет).txt",
+      "pageid": "2139455",
+      "title": "Союз Аполлон (марка сигарет)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%8E%D0%B7%20%D0%90%D0%BF%D0%BE%D0%BB%D0%BB%D0%BE%D0%BD%20%28%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%20%D1%81%D0%B8%D0%B3%D0%B0%D1%80%D0%B5%D1%82%29",
+      "chars": 2077
+    },
+    {
+      "file": "Troops.txt",
+      "pageid": "2139456",
+      "title": "Troops",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Troops",
+      "chars": 915
+    },
+    {
+      "file": "Гуйцзян.txt",
+      "pageid": "2139467",
+      "title": "Гуйцзян",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%83%D0%B9%D1%86%D0%B7%D1%8F%D0%BD",
+      "chars": 925
+    },
+    {
+      "file": "Die_Sechste_Armee.txt",
+      "pageid": "2139473",
+      "title": "Die Sechste Armee",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Die%20Sechste%20Armee",
+      "chars": 1858
+    },
+    {
+      "file": "Корнале.txt",
+      "pageid": "2371839",
+      "title": "Корнале",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BD%D0%B0%D0%BB%D0%B5",
+      "chars": 514
+    },
+    {
+      "file": "Корвино-Сан-Квирико.txt",
+      "pageid": "2371840",
+      "title": "Корвино-Сан-Квирико",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%B2%D0%B8%D0%BD%D0%BE-%D0%A1%D0%B0%D0%BD-%D0%9A%D0%B2%D0%B8%D1%80%D0%B8%D0%BA%D0%BE",
+      "chars": 522
+    },
+    {
+      "file": "Одесский_академический_украинский_музыкально-драматический_театр_имени_В._Василь.txt",
+      "pageid": "2510650",
+      "title": "Одесский академический украинский музыкально-драматический театр имени В. Василько",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B4%D0%B5%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE-%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%82%D0%B5%D0%B0%D1%82%D1%80%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%92.%20%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%BA%D0%BE",
+      "chars": 1254
+    },
+    {
+      "file": "Капский_полуостров.txt",
+      "pageid": "2510654",
+      "title": "Капский полуостров",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BF%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BE%D0%BB%D1%83%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2",
+      "chars": 584
+    },
+    {
+      "file": "Марек.txt",
+      "pageid": "2510664",
+      "title": "Марек",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B5%D0%BA",
+      "chars": 1064
+    },
+    {
+      "file": "Охраняемые_территории_Капской_флористической_области.txt",
+      "pageid": "2510675",
+      "title": "Охраняемые территории Капской флористической области",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%85%D1%80%D0%B0%D0%BD%D1%8F%D0%B5%D0%BC%D1%8B%D0%B5%20%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D0%9A%D0%B0%D0%BF%D1%81%D0%BA%D0%BE%D0%B9%20%D1%84%D0%BB%D0%BE%D1%80%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8",
+      "chars": 3722
+    },
+    {
+      "file": "Хилл,_Ливай.txt",
+      "pageid": "2510678",
+      "title": "Хилл, Ливай",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%BB%D0%BB%2C%20%D0%9B%D0%B8%D0%B2%D0%B0%D0%B9",
+      "chars": 2684
+    },
+    {
+      "file": "Классический_либерализм.txt",
+      "pageid": "2510683",
+      "title": "Классический либерализм",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BB%D0%B8%D0%B1%D0%B5%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC",
+      "chars": 3949
+    },
+    {
+      "file": "Дива_(фильм).txt",
+      "pageid": "2510684",
+      "title": "Дива (фильм)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%B2%D0%B0%20%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29",
+      "chars": 3068
+    },
+    {
+      "file": "Стерлибашевское_медресе.txt",
+      "pageid": "2510685",
+      "title": "Стерлибашевское медресе",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%80%D0%BB%D0%B8%D0%B1%D0%B0%D1%88%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BC%D0%B5%D0%B4%D1%80%D0%B5%D1%81%D0%B5",
+      "chars": 1627
+    },
+    {
+      "file": "Подстрочник_(фильм).txt",
+      "pageid": "2510687",
+      "title": "Подстрочник (фильм)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%81%D1%82%D1%80%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29",
+      "chars": 3406
+    },
+    {
+      "file": "Порт_Александра_III.txt",
+      "pageid": "2510695",
+      "title": "Порт Александра III",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%82%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%20III",
+      "chars": 7768
+    },
+    {
+      "file": "Олейник,_Степан_Иванович.txt",
+      "pageid": "2510696",
+      "title": "Олейник, Степан Иванович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B5%D0%B9%D0%BD%D0%B8%D0%BA%2C%20%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 3384
+    },
+    {
+      "file": "Мета_(река).txt",
+      "pageid": "2510700",
+      "title": "Мета (река)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%20%28%D1%80%D0%B5%D0%BA%D0%B0%29",
+      "chars": 650
+    },
+    {
+      "file": "Флаг_Ужура.txt",
+      "pageid": "2510716",
+      "title": "Флаг Ужура",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BB%D0%B0%D0%B3%20%D0%A3%D0%B6%D1%83%D1%80%D0%B0",
+      "chars": 1942
+    },
+    {
+      "file": "Мартинек,_Роберт.txt",
+      "pageid": "2510718",
+      "title": "Мартинек, Роберт",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B5%D0%BA%2C%20%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82",
+      "chars": 2708
+    },
+    {
+      "file": "Берья_(район).txt",
+      "pageid": "2510726",
+      "title": "Берья (район)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D1%8C%D1%8F%20%28%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29",
+      "chars": 652
+    },
+    {
+      "file": "(Shake,_Shake,_Shake)_Shake_Your_Booty.txt",
+      "pageid": "2510732",
+      "title": "(Shake, Shake, Shake) Shake Your Booty",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%28Shake%2C%20Shake%2C%20Shake%29%20Shake%20Your%20Booty",
+      "chars": 1040
+    },
+    {
+      "file": "Монах_у_моря.txt",
+      "pageid": "2510735",
+      "title": "Монах у моря",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BD%D0%B0%D1%85%20%D1%83%20%D0%BC%D0%BE%D1%80%D1%8F",
+      "chars": 1624
+    },
+    {
+      "file": "Бутха-Бутхе_(район).txt",
+      "pageid": "2510739",
+      "title": "Бутха-Бутхе (район)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%82%D1%85%D0%B0-%D0%91%D1%83%D1%82%D1%85%D0%B5%20%28%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29",
+      "chars": 590
+    },
+    {
+      "file": "Иоганн_и_Венделин_фон_Шпейер.txt",
+      "pageid": "2510744",
+      "title": "Иоганн и Венделин фон Шпейер",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BE%D0%B3%D0%B0%D0%BD%D0%BD%20%D0%B8%20%D0%92%D0%B5%D0%BD%D0%B4%D0%B5%D0%BB%D0%B8%D0%BD%20%D1%84%D0%BE%D0%BD%20%D0%A8%D0%BF%D0%B5%D0%B9%D0%B5%D1%80",
+      "chars": 2360
+    },
+    {
+      "file": "Лерибе_(район).txt",
+      "pageid": "2510746",
+      "title": "Лерибе (район)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%80%D0%B8%D0%B1%D0%B5%20%28%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29",
+      "chars": 1004
+    },
+    {
+      "file": "Джунд_аш-Шам.txt",
+      "pageid": "2607442",
+      "title": "Джунд аш-Шам",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D1%83%D0%BD%D0%B4%20%D0%B0%D1%88-%D0%A8%D0%B0%D0%BC",
+      "chars": 688
+    },
+    {
+      "file": "Радаловка.txt",
+      "pageid": "2607449",
+      "title": "Радаловка",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%B0%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0",
+      "chars": 704
+    },
+    {
+      "file": "Антитетон.txt",
+      "pageid": "2607451",
+      "title": "Антитетон",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D0%B8%D1%82%D0%B5%D1%82%D0%BE%D0%BD",
+      "chars": 1301
+    },
+    {
+      "file": "Tachysphex.txt",
+      "pageid": "2607456",
+      "title": "Tachysphex",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Tachysphex",
+      "chars": 614
+    },
+    {
+      "file": "Алая_буква_(фильм,_2004).txt",
+      "pageid": "2607460",
+      "title": "Алая буква (фильм, 2004)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B0%D1%8F%20%D0%B1%D1%83%D0%BA%D0%B2%D0%B0%20%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C%202004%29",
+      "chars": 892
+    },
+    {
+      "file": "Дмитриев,_Николай_Фёдорович_(поэт).txt",
+      "pageid": "2607470",
+      "title": "Дмитриев, Николай Фёдорович (поэт)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%2C%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9%20%D0%A4%D1%91%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87%20%28%D0%BF%D0%BE%D1%8D%D1%82%29",
+      "chars": 5728
+    },
+    {
+      "file": "Янак,_Павел.txt",
+      "pageid": "2607479",
+      "title": "Янак, Павел",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BD%D0%B0%D0%BA%2C%20%D0%9F%D0%B0%D0%B2%D0%B5%D0%BB",
+      "chars": 5857
+    },
+    {
+      "file": "Романовка_(Глобинский_район).txt",
+      "pageid": "2607483",
+      "title": "Романовка (Глобинский район)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%20%28%D0%93%D0%BB%D0%BE%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29",
+      "chars": 802
+    },
+    {
+      "file": "Токтогульское_водохранилище.txt",
+      "pageid": "2607487",
+      "title": "Токтогульское водохранилище",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BA%D1%82%D0%BE%D0%B3%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B5%20%D0%B2%D0%BE%D0%B4%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D0%B5",
+      "chars": 1159
+    },
+    {
+      "file": "Верховятский_Екатерининский_монастырь.txt",
+      "pageid": "2607488",
+      "title": "Верховятский Екатерининский монастырь",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D1%85%D0%BE%D0%B2%D1%8F%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C",
+      "chars": 2428
+    },
+    {
+      "file": "Шашко,_Иван_Иванович.txt",
+      "pageid": "2607495",
+      "title": "Шашко, Иван Иванович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%88%D0%BA%D0%BE%2C%20%D0%98%D0%B2%D0%B0%D0%BD%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 522
+    },
+    {
+      "file": "Tachytes.txt",
+      "pageid": "2607496",
+      "title": "Tachytes",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Tachytes",
+      "chars": 1137
+    },
+    {
+      "file": "Перехват_(программирование).txt",
+      "pageid": "2607497",
+      "title": "Перехват (программирование)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D1%85%D0%B2%D0%B0%D1%82%20%28%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%29",
+      "chars": 7957
+    },
+    {
+      "file": "Руда_(Глобинский_район).txt",
+      "pageid": "2607506",
+      "title": "Руда (Глобинский район)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D0%B4%D0%B0%20%28%D0%93%D0%BB%D0%BE%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29",
+      "chars": 650
+    },
+    {
+      "file": "Колледж_всех_душ.txt",
+      "pageid": "2607512",
+      "title": "Колледж всех душ",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6%20%D0%B2%D1%81%D0%B5%D1%85%20%D0%B4%D1%83%D1%88",
+      "chars": 6665
+    },
+    {
+      "file": "Зитек,_Йосеф.txt",
+      "pageid": "2607519",
+      "title": "Зитек, Йосеф",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B8%D1%82%D0%B5%D0%BA%2C%20%D0%99%D0%BE%D1%81%D0%B5%D1%84",
+      "chars": 772
+    },
+    {
+      "file": "Ли_Цюаньхуэй,_Пётр.txt",
+      "pageid": "2607521",
+      "title": "Ли Цюаньхуэй, Пётр",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%20%D0%A6%D1%8E%D0%B0%D0%BD%D1%8C%D1%85%D1%83%D1%8D%D0%B9%2C%20%D0%9F%D1%91%D1%82%D1%80",
+      "chars": 892
+    },
+    {
+      "file": "Сил-Ки.txt",
+      "pageid": "2743990",
+      "title": "Сил-Ки",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BB-%D0%9A%D0%B8",
+      "chars": 662
+    },
+    {
+      "file": "Силезская_Википедия.txt",
+      "pageid": "2743993",
+      "title": "Силезская Википедия",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BB%D0%B5%D0%B7%D1%81%D0%BA%D0%B0%D1%8F%20%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F",
+      "chars": 2986
+    },
+    {
+      "file": "OGLE-TR-211.txt",
+      "pageid": "2744000",
+      "title": "OGLE-TR-211",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/OGLE-TR-211",
+      "chars": 824
+    },
+    {
+      "file": "Шлесерс,_Айнарс.txt",
+      "pageid": "2744002",
+      "title": "Шлесерс, Айнарс",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%BB%D0%B5%D1%81%D0%B5%D1%80%D1%81%2C%20%D0%90%D0%B9%D0%BD%D0%B0%D1%80%D1%81",
+      "chars": 7907
+    },
+    {
+      "file": "Леоция_скользкая.txt",
+      "pageid": "2744010",
+      "title": "Леоция скользкая",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BE%D1%86%D0%B8%D1%8F%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%B7%D0%BA%D0%B0%D1%8F",
+      "chars": 1099
+    },
+    {
+      "file": "Вязовок_(Лубенский_район).txt",
+      "pageid": "2744021",
+      "title": "Вязовок (Лубенский район)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%8F%D0%B7%D0%BE%D0%B2%D0%BE%D0%BA%20%28%D0%9B%D1%83%D0%B1%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29",
+      "chars": 783
+    },
+    {
+      "file": "Б-502.txt",
+      "pageid": "2744038",
+      "title": "Б-502",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91-502",
+      "chars": 1585
+    },
+    {
+      "file": "Альба_(жанр).txt",
+      "pageid": "2744040",
+      "title": "Альба (жанр)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D1%8C%D0%B1%D0%B0%20%28%D0%B6%D0%B0%D0%BD%D1%80%29",
+      "chars": 1738
+    },
+    {
+      "file": "Кармалка.txt",
+      "pageid": "2744043",
+      "title": "Кармалка",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BC%D0%B0%D0%BB%D0%BA%D0%B0",
+      "chars": 948
+    },
+    {
+      "file": "Вологодское_общество_изучения_Северного_края.txt",
+      "pageid": "2744057",
+      "title": "Вологодское общество изучения Северного края",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%BE%D0%B3%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE%20%D0%B8%D0%B7%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F",
+      "chars": 7964
+    },
+    {
+      "file": "Воинка_(Крым).txt",
+      "pageid": "2744079",
+      "title": "Воинка (Крым)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B8%D0%BD%D0%BA%D0%B0%20%28%D0%9A%D1%80%D1%8B%D0%BC%29",
+      "chars": 5687
+    },
+    {
+      "file": "Гонцы_(Полтавская_область).txt",
+      "pageid": "2744093",
+      "title": "Гонцы (Полтавская область)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BD%D1%86%D1%8B%20%28%D0%9F%D0%BE%D0%BB%D1%82%D0%B0%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "chars": 991
+    },
+    {
+      "file": "Кассианов_Учемский_монастырь.txt",
+      "pageid": "2744094",
+      "title": "Кассианов Учемский монастырь",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%A3%D1%87%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C",
+      "chars": 1280
+    },
+    {
+      "file": "Кракеб.txt",
+      "pageid": "2744102",
+      "title": "Кракеб",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D0%BA%D0%B5%D0%B1",
+      "chars": 556
+    },
+    {
+      "file": "Флаг_Ноябрьска.txt",
+      "pageid": "2744127",
+      "title": "Флаг Ноябрьска",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BB%D0%B0%D0%B3%20%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B0",
+      "chars": 2855
+    },
+    {
+      "file": "Чёрный_легион_(Хорватия).txt",
+      "pageid": "2744130",
+      "title": "Чёрный легион (Хорватия)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9%20%D0%BB%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%20%28%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F%29",
+      "chars": 1413
+    },
+    {
+      "file": "Локомотив-Ангара.txt",
+      "pageid": "2918741",
+      "title": "Локомотив-Ангара",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%BA%D0%BE%D0%BC%D0%BE%D1%82%D0%B8%D0%B2-%D0%90%D0%BD%D0%B3%D0%B0%D1%80%D0%B0",
+      "chars": 3742
+    },
+    {
+      "file": "Помпонии.txt",
+      "pageid": "2918753",
+      "title": "Помпонии",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B8%D0%B8",
+      "chars": 3082
+    },
+    {
+      "file": "Разговор_с_Дмитрием_Медведевым.txt",
+      "pageid": "2918754",
+      "title": "Разговор с Дмитрием Медведевым",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B7%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%20%D1%81%20%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%BC%20%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D0%B5%D0%B2%D1%8B%D0%BC",
+      "chars": 7943
+    },
+    {
+      "file": "Епархия_Эймоса.txt",
+      "pageid": "2918777",
+      "title": "Епархия Эймоса",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D1%8F%20%D0%AD%D0%B9%D0%BC%D0%BE%D1%81%D0%B0",
+      "chars": 965
+    },
+    {
+      "file": "German_Masters_2011.txt",
+      "pageid": "2918778",
+      "title": "German Masters 2011",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/German%20Masters%202011",
+      "chars": 3543
+    },
+    {
+      "file": "Мельник,_Александр_Гаврилович.txt",
+      "pageid": "2918781",
+      "title": "Мельник, Александр Гаврилович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%2C%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%20%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 1059
+    },
+    {
+      "file": "До_смерти_красива.txt",
+      "pageid": "2918786",
+      "title": "До смерти красива",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%20%D1%81%D0%BC%D0%B5%D1%80%D1%82%D0%B8%20%D0%BA%D1%80%D0%B0%D1%81%D0%B8%D0%B2%D0%B0",
+      "chars": 7886
+    },
+    {
+      "file": "Фасо-Йенненга.txt",
+      "pageid": "2918788",
+      "title": "Фасо-Йенненга",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D1%81%D0%BE-%D0%99%D0%B5%D0%BD%D0%BD%D0%B5%D0%BD%D0%B3%D0%B0",
+      "chars": 977
+    },
+    {
+      "file": "Aridarum.txt",
+      "pageid": "2918792",
+      "title": "Aridarum",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Aridarum",
+      "chars": 2346
+    },
+    {
+      "file": "Я,_Клавдий_(книга).txt",
+      "pageid": "2918799",
+      "title": "Я, Клавдий (книга)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%2C%20%D0%9A%D0%BB%D0%B0%D0%B2%D0%B4%D0%B8%D0%B9%20%28%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%29",
+      "chars": 2936
+    },
+    {
+      "file": "Дьякос,_Атанасиос.txt",
+      "pageid": "2918815",
+      "title": "Дьякос, Атанасиос",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8C%D1%8F%D0%BA%D0%BE%D1%81%2C%20%D0%90%D1%82%D0%B0%D0%BD%D0%B0%D1%81%D0%B8%D0%BE%D1%81",
+      "chars": 2847
+    },
+    {
+      "file": "Епархия_Мон-Лорье.txt",
+      "pageid": "2918821",
+      "title": "Епархия Мон-Лорье",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D1%8F%20%D0%9C%D0%BE%D0%BD-%D0%9B%D0%BE%D1%80%D1%8C%D0%B5",
+      "chars": 1014
+    },
+    {
+      "file": "Всесоюзные_зимние_соревнования_по_волейболу.txt",
+      "pageid": "2918829",
+      "title": "Всесоюзные зимние соревнования по волейболу",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%81%D0%B5%D1%81%D0%BE%D1%8E%D0%B7%D0%BD%D1%8B%D0%B5%20%D0%B7%D0%B8%D0%BC%D0%BD%D0%B8%D0%B5%20%D1%81%D0%BE%D1%80%D0%B5%D0%B2%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D0%B2%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D0%BE%D0%BB%D1%83",
+      "chars": 852
+    },
+    {
+      "file": "Городская_больница_(Находка).txt",
+      "pageid": "2918836",
+      "title": "Городская больница (Находка)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D0%B0%20%28%D0%9D%D0%B0%D1%85%D0%BE%D0%B4%D0%BA%D0%B0%29",
+      "chars": 1431
+    },
+    {
+      "file": "Disney’s_Aladdin_in_Nasira’s_Revenge.txt",
+      "pageid": "2918839",
+      "title": "Disney’s Aladdin in Nasira’s Revenge",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Disney%E2%80%99s%20Aladdin%20in%20Nasira%E2%80%99s%20Revenge",
+      "chars": 5628
+    },
+    {
+      "file": "Skin_Alley.txt",
+      "pageid": "2918845",
+      "title": "Skin Alley",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Skin%20Alley",
+      "chars": 1918
+    },
+    {
+      "file": "Епархия_Руэн-Норанды.txt",
+      "pageid": "2918846",
+      "title": "Епархия Руэн-Норанды",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D1%8F%20%D0%A0%D1%83%D1%8D%D0%BD-%D0%9D%D0%BE%D1%80%D0%B0%D0%BD%D0%B4%D1%8B",
+      "chars": 655
+    },
+    {
+      "file": "Холбрук,_Ричард.txt",
+      "pageid": "2918848",
+      "title": "Холбрук, Ричард",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BB%D0%B1%D1%80%D1%83%D0%BA%2C%20%D0%A0%D0%B8%D1%87%D0%B0%D1%80%D0%B4",
+      "chars": 5588
+    },
+    {
+      "file": "Большая_Кугульта.txt",
+      "pageid": "3084582",
+      "title": "Большая Кугульта",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F%20%D0%9A%D1%83%D0%B3%D1%83%D0%BB%D1%8C%D1%82%D0%B0",
+      "chars": 946
+    },
+    {
+      "file": "Большая_Сандата.txt",
+      "pageid": "3084584",
+      "title": "Большая Сандата",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F%20%D0%A1%D0%B0%D0%BD%D0%B4%D0%B0%D1%82%D0%B0",
+      "chars": 669
+    },
+    {
+      "file": "Большой_Гок.txt",
+      "pageid": "3084585",
+      "title": "Большой Гок",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9%20%D0%93%D0%BE%D0%BA",
+      "chars": 938
+    },
+    {
+      "file": "Грушевая_(река,_впадает_в_Сенгилеевское_водохранилище).txt",
+      "pageid": "3084586",
+      "title": "Грушевая (река, впадает в Сенгилеевское водохранилище)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D1%83%D1%88%D0%B5%D0%B2%D0%B0%D1%8F%20%28%D1%80%D0%B5%D0%BA%D0%B0%2C%20%D0%B2%D0%BF%D0%B0%D0%B4%D0%B0%D0%B5%D1%82%20%D0%B2%20%D0%A1%D0%B5%D0%BD%D0%B3%D0%B8%D0%BB%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B5%20%D0%B2%D0%BE%D0%B4%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%29",
+      "chars": 676
+    },
+    {
+      "file": "Сладкая_Балка_(река,_впадает_в_Птичье_озеро).txt",
+      "pageid": "3084587",
+      "title": "Сладкая Балка (река, впадает в Птичье озеро)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0%D1%8F%20%D0%91%D0%B0%D0%BB%D0%BA%D0%B0%20%28%D1%80%D0%B5%D0%BA%D0%B0%2C%20%D0%B2%D0%BF%D0%B0%D0%B4%D0%B0%D0%B5%D1%82%20%D0%B2%20%D0%9F%D1%82%D0%B8%D1%87%D1%8C%D0%B5%20%D0%BE%D0%B7%D0%B5%D1%80%D0%BE%29",
+      "chars": 575
+    },
+    {
+      "file": "Калалы.txt",
+      "pageid": "3084588",
+      "title": "Калалы",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B0%D0%BB%D1%8B",
+      "chars": 1483
+    },
+    {
+      "file": "Правоегорлыкский_канал.txt",
+      "pageid": "3084589",
+      "title": "Правоегорлыкский канал",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE%D1%80%D0%BB%D1%8B%D0%BA%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB",
+      "chars": 600
+    },
+    {
+      "file": "Ростовский_канал.txt",
+      "pageid": "3084590",
+      "title": "Ростовский канал",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB",
+      "chars": 656
+    },
+    {
+      "file": "Малая_Кугульта.txt",
+      "pageid": "3084591",
+      "title": "Малая Кугульта",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%B0%D1%8F%20%D0%9A%D1%83%D0%B3%D1%83%D0%BB%D1%8C%D1%82%D0%B0",
+      "chars": 683
+    },
+    {
+      "file": "Малая_Сандата.txt",
+      "pageid": "3084592",
+      "title": "Малая Сандата",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%B0%D1%8F%20%D0%A1%D0%B0%D0%BD%D0%B4%D0%B0%D1%82%D0%B0",
+      "chars": 597
+    },
+    {
+      "file": "Малый_Гок.txt",
+      "pageid": "3084593",
+      "title": "Малый Гок",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D1%8B%D0%B9%20%D0%93%D0%BE%D0%BA",
+      "chars": 603
+    },
+    {
+      "file": "Рассыпная_(приток_Егорлыка).txt",
+      "pageid": "3084594",
+      "title": "Рассыпная (приток Егорлыка)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D1%81%D1%8B%D0%BF%D0%BD%D0%B0%D1%8F%20%28%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D0%BA%20%D0%95%D0%B3%D0%BE%D1%80%D0%BB%D1%8B%D0%BA%D0%B0%29",
+      "chars": 1081
+    },
+    {
+      "file": "Расшеватка.txt",
+      "pageid": "3084595",
+      "title": "Расшеватка",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D1%88%D0%B5%D0%B2%D0%B0%D1%82%D0%BA%D0%B0",
+      "chars": 1045
+    },
+    {
+      "file": "Сухой_Лог_(приток_Егорлыка).txt",
+      "pageid": "3084596",
+      "title": "Сухой Лог (приток Егорлыка)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%85%D0%BE%D0%B9%20%D0%9B%D0%BE%D0%B3%20%28%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D0%BA%20%D0%95%D0%B3%D0%BE%D1%80%D0%BB%D1%8B%D0%BA%D0%B0%29",
+      "chars": 576
+    },
+    {
+      "file": "Татарка_(приток_Калалы).txt",
+      "pageid": "3084598",
+      "title": "Татарка (приток Калалы)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0%20%28%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D0%BA%20%D0%9A%D0%B0%D0%BB%D0%B0%D0%BB%D1%8B%29",
+      "chars": 611
+    },
+    {
+      "file": "Терновка_(приток_Ташлы).txt",
+      "pageid": "3084599",
+      "title": "Терновка (приток Ташлы)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%20%28%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D0%BA%20%D0%A2%D0%B0%D1%88%D0%BB%D1%8B%29",
+      "chars": 550
+    },
+    {
+      "file": "Терновочка.txt",
+      "pageid": "3084600",
+      "title": "Терновочка",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%B2%D0%BE%D1%87%D0%BA%D0%B0",
+      "chars": 593
+    },
+    {
+      "file": "Тугулук_(река).txt",
+      "pageid": "3084601",
+      "title": "Тугулук (река)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%B3%D1%83%D0%BB%D1%83%D0%BA%20%28%D1%80%D0%B5%D0%BA%D0%B0%29",
+      "chars": 801
+    },
+    {
+      "file": "Шангала_(река).txt",
+      "pageid": "3084602",
+      "title": "Шангала (река)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BD%D0%B3%D0%B0%D0%BB%D0%B0%20%28%D1%80%D0%B5%D0%BA%D0%B0%29",
+      "chars": 604
+    },
+    {
+      "file": "Земзюлька.txt",
+      "pageid": "3084603",
+      "title": "Земзюлька",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%B7%D1%8E%D0%BB%D1%8C%D0%BA%D0%B0",
+      "chars": 756
+    },
+    {
+      "file": "Абдурахим-бий.txt",
+      "pageid": "3217597",
+      "title": "Абдурахим-бий",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B4%D1%83%D1%80%D0%B0%D1%85%D0%B8%D0%BC-%D0%B1%D0%B8%D0%B9",
+      "chars": 1030
+    },
+    {
+      "file": "Суббуря.txt",
+      "pageid": "3217603",
+      "title": "Суббуря",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%B1%D0%B1%D1%83%D1%80%D1%8F",
+      "chars": 1319
+    },
+    {
+      "file": "Безенчук_(значения).txt",
+      "pageid": "3217620",
+      "title": "Безенчук (значения)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B7%D0%B5%D0%BD%D1%87%D1%83%D0%BA%20%28%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%29",
+      "chars": 569
+    },
+    {
+      "file": "Абдулкарим-бий.txt",
+      "pageid": "3217622",
+      "title": "Абдулкарим-бий",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B4%D1%83%D0%BB%D0%BA%D0%B0%D1%80%D0%B8%D0%BC-%D0%B1%D0%B8%D0%B9",
+      "chars": 1370
+    },
+    {
+      "file": "Парк_Есенина.txt",
+      "pageid": "3217634",
+      "title": "Парк Есенина",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BA%20%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0",
+      "chars": 2043
+    },
+    {
+      "file": "Баттье,_Шейн.txt",
+      "pageid": "3217672",
+      "title": "Баттье, Шейн",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%82%D1%82%D1%8C%D0%B5%2C%20%D0%A8%D0%B5%D0%B9%D0%BD",
+      "chars": 1156
+    },
+    {
+      "file": "Улица_Белинского_(Пенза).txt",
+      "pageid": "3217675",
+      "title": "Улица Белинского (Пенза)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D0%B8%D1%86%D0%B0%20%D0%91%D0%B5%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%28%D0%9F%D0%B5%D0%BD%D0%B7%D0%B0%29",
+      "chars": 3238
+    },
+    {
+      "file": "Калоед-бык.txt",
+      "pageid": "3217681",
+      "title": "Калоед-бык",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%BE%D0%B5%D0%B4-%D0%B1%D1%8B%D0%BA",
+      "chars": 787
+    },
+    {
+      "file": "Луначарское.txt",
+      "pageid": "3217703",
+      "title": "Луначарское",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D0%BD%D0%B0%D1%87%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B5",
+      "chars": 646
+    },
+    {
+      "file": "Восточно-Африканское_плоскогорье.txt",
+      "pageid": "3217753",
+      "title": "Восточно-Африканское плоскогорье",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%BE-%D0%90%D1%84%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BF%D0%BB%D0%BE%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%8C%D0%B5",
+      "chars": 826
+    },
+    {
+      "file": "Отыльмотылькикэ.txt",
+      "pageid": "3402943",
+      "title": "Отыльмотылькикэ",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%82%D1%8B%D0%BB%D1%8C%D0%BC%D0%BE%D1%82%D1%8B%D0%BB%D1%8C%D0%BA%D0%B8%D0%BA%D1%8D",
+      "chars": 620
+    },
+    {
+      "file": "Пальцакы.txt",
+      "pageid": "3402945",
+      "title": "Пальцакы",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB%D1%8C%D1%86%D0%B0%D0%BA%D1%8B",
+      "chars": 812
+    },
+    {
+      "file": "Панча.txt",
+      "pageid": "3402947",
+      "title": "Панча",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%87%D0%B0",
+      "chars": 607
+    },
+    {
+      "file": "Панчаткы.txt",
+      "pageid": "3402948",
+      "title": "Панчаткы",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%87%D0%B0%D1%82%D0%BA%D1%8B",
+      "chars": 772
+    },
+    {
+      "file": "Панчаткыщитчар.txt",
+      "pageid": "3402949",
+      "title": "Панчаткыщитчар",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%87%D0%B0%D1%82%D0%BA%D1%8B%D1%89%D0%B8%D1%82%D1%87%D0%B0%D1%80",
+      "chars": 2719
+    },
+    {
+      "file": "Парусовая.txt",
+      "pageid": "3402953",
+      "title": "Парусовая",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%83%D1%81%D0%BE%D0%B2%D0%B0%D1%8F",
+      "chars": 745
+    },
+    {
+      "file": "Пеляжья_(река).txt",
+      "pageid": "3402955",
+      "title": "Пеляжья (река)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D0%BB%D1%8F%D0%B6%D1%8C%D1%8F%20%28%D1%80%D0%B5%D0%BA%D0%B0%29",
+      "chars": 536
+    },
+    {
+      "file": "Пэлэктытюнампылькы.txt",
+      "pageid": "3402956",
+      "title": "Пэлэктытюнампылькы",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%8D%D0%BB%D1%8D%D0%BA%D1%82%D1%8B%D1%82%D1%8E%D0%BD%D0%B0%D0%BC%D0%BF%D1%8B%D0%BB%D1%8C%D0%BA%D1%8B",
+      "chars": 623
+    },
+    {
+      "file": "Пихтиен.txt",
+      "pageid": "3402962",
+      "title": "Пихтиен",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D1%85%D1%82%D0%B8%D0%B5%D0%BD",
+      "chars": 500
+    },
+    {
+      "file": "Печчалькикэ.txt",
+      "pageid": "3402963",
+      "title": "Печчалькикэ",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%87%D1%87%D0%B0%D0%BB%D1%8C%D0%BA%D0%B8%D0%BA%D1%8D",
+      "chars": 511
+    },
+    {
+      "file": "Пычинкы.txt",
+      "pageid": "3402964",
+      "title": "Пычинкы",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%8B%D1%87%D0%B8%D0%BD%D0%BA%D1%8B",
+      "chars": 501
+    },
+    {
+      "file": "Печчалькы_(приток_Таза).txt",
+      "pageid": "3402965",
+      "title": "Печчалькы (приток Таза)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%87%D1%87%D0%B0%D0%BB%D1%8C%D0%BA%D1%8B%20%28%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D0%BA%20%D0%A2%D0%B0%D0%B7%D0%B0%29",
+      "chars": 799
+    },
+    {
+      "file": "Рудые_(Гомельская_область).txt",
+      "pageid": "3556433",
+      "title": "Рудые (Гомельская область)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D0%B4%D1%8B%D0%B5%20%28%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "chars": 1682
+    },
+    {
+      "file": "Crematogaster_subdentata.txt",
+      "pageid": "3556434",
+      "title": "Crematogaster subdentata",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Crematogaster%20subdentata",
+      "chars": 1133
+    },
+    {
+      "file": "Кершоу,_Эбби_Ли.txt",
+      "pageid": "3556437",
+      "title": "Кершоу, Эбби Ли",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D1%80%D1%88%D0%BE%D1%83%2C%20%D0%AD%D0%B1%D0%B1%D0%B8%20%D0%9B%D0%B8",
+      "chars": 6027
+    },
+    {
+      "file": "Петрок_ап_Клемен.txt",
+      "pageid": "3556439",
+      "title": "Петрок ап Клемен",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BA%20%D0%B0%D0%BF%20%D0%9A%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD",
+      "chars": 714
+    },
+    {
+      "file": "Christmas_in_Hollywood.txt",
+      "pageid": "3556443",
+      "title": "Christmas in Hollywood",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Christmas%20in%20Hollywood",
+      "chars": 872
+    },
+    {
+      "file": "Панорама-Пойнт.txt",
+      "pageid": "3556444",
+      "title": "Панорама-Пойнт",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0-%D0%9F%D0%BE%D0%B9%D0%BD%D1%82",
+      "chars": 512
+    },
+    {
+      "file": "Фишер,_Джонатан_(художник).txt",
+      "pageid": "3556457",
+      "title": "Фишер, Джонатан (художник)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B8%D1%88%D0%B5%D1%80%2C%20%D0%94%D0%B6%D0%BE%D0%BD%D0%B0%D1%82%D0%B0%D0%BD%20%28%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA%29",
+      "chars": 520
+    },
+    {
+      "file": "Май_(фильм).txt",
+      "pageid": "3556460",
+      "title": "Май (фильм)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B9%20%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29",
+      "chars": 2167
+    },
+    {
+      "file": "Нотр-Дам-ля-Гранд.txt",
+      "pageid": "3556461",
+      "title": "Нотр-Дам-ля-Гранд",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%82%D1%80-%D0%94%D0%B0%D0%BC-%D0%BB%D1%8F-%D0%93%D1%80%D0%B0%D0%BD%D0%B4",
+      "chars": 7989
+    },
+    {
+      "file": "Кулмин_ап_Петрок.txt",
+      "pageid": "3556464",
+      "title": "Кулмин ап Петрок",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D0%BC%D0%B8%D0%BD%20%D0%B0%D0%BF%20%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BA",
+      "chars": 580
+    },
+    {
+      "file": "Синицын,_Дмитрий_Владимирович.txt",
+      "pageid": "3556467",
+      "title": "Синицын, Дмитрий Владимирович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B8%D1%86%D1%8B%D0%BD%2C%20%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 774
+    },
+    {
+      "file": "Кимбалл_(округ).txt",
+      "pageid": "3556472",
+      "title": "Кимбалл (округ)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%BC%D0%B1%D0%B0%D0%BB%D0%BB%20%28%D0%BE%D0%BA%D1%80%D1%83%D0%B3%29",
+      "chars": 2077
+    },
+    {
+      "file": "Ольховчик_(Тернопольская_область).txt",
+      "pageid": "3556476",
+      "title": "Ольховчик (Тернопольская область)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D1%8C%D1%85%D0%BE%D0%B2%D1%87%D0%B8%D0%BA%20%28%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "chars": 801
+    },
+    {
+      "file": "Дунгарт_ап_Кулмин.txt",
+      "pageid": "3556477",
+      "title": "Дунгарт ап Кулмин",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%BD%D0%B3%D0%B0%D1%80%D1%82%20%D0%B0%D0%BF%20%D0%9A%D1%83%D0%BB%D0%BC%D0%B8%D0%BD",
+      "chars": 554
+    },
+    {
+      "file": "Оришковцы_(Гусятинский_район).txt",
+      "pageid": "3556487",
+      "title": "Оришковцы (Гусятинский район)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D0%B8%D1%88%D0%BA%D0%BE%D0%B2%D1%86%D1%8B%20%28%D0%93%D1%83%D1%81%D1%8F%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29",
+      "chars": 714
+    },
+    {
+      "file": "Геррен_ап_Дунгарт.txt",
+      "pageid": "3556489",
+      "title": "Геррен ап Дунгарт",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D1%80%D0%B5%D0%BD%20%D0%B0%D0%BF%20%D0%94%D1%83%D0%BD%D0%B3%D0%B0%D1%80%D1%82",
+      "chars": 637
+    },
+    {
+      "file": "Парламентские_выборы_в_Словении_(2011).txt",
+      "pageid": "3609863",
+      "title": "Парламентские выборы в Словении (2011)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%B2%20%D0%A1%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D0%B8%D0%B8%20%282011%29",
+      "chars": 2994
+    },
+    {
+      "file": "Кубок_Франции_по_футболу_2011_2012.txt",
+      "pageid": "3609864",
+      "title": "Кубок Франции по футболу 2011/2012",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B1%D0%BE%D0%BA%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8%20%D0%BF%D0%BE%20%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83%202011/2012",
+      "chars": 2499
+    },
+    {
+      "file": "Офросимова,_Настасья_Дмитриевна.txt",
+      "pageid": "3609874",
+      "title": "Офросимова, Настасья Дмитриевна",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%84%D1%80%D0%BE%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%D0%B0%2C%20%D0%9D%D0%B0%D1%81%D1%82%D0%B0%D1%81%D1%8C%D1%8F%20%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%BD%D0%B0",
+      "chars": 7253
+    },
+    {
+      "file": "Атаева,_Аксолтан_Тореевна.txt",
+      "pageid": "3609899",
+      "title": "Атаева, Аксолтан Тореевна",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%82%D0%B0%D0%B5%D0%B2%D0%B0%2C%20%D0%90%D0%BA%D1%81%D0%BE%D0%BB%D1%82%D0%B0%D0%BD%20%D0%A2%D0%BE%D1%80%D0%B5%D0%B5%D0%B2%D0%BD%D0%B0",
+      "chars": 2970
+    },
+    {
+      "file": "Нгамбайский_язык.txt",
+      "pageid": "3609901",
+      "title": "Нгамбайский язык",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B3%D0%B0%D0%BC%D0%B1%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%20%D1%8F%D0%B7%D1%8B%D0%BA",
+      "chars": 509
+    },
+    {
+      "file": "Овата.txt",
+      "pageid": "3609912",
+      "title": "Овата",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B2%D0%B0%D1%82%D0%B0",
+      "chars": 4679
+    },
+    {
+      "file": "Ландер,_Морган.txt",
+      "pageid": "3609917",
+      "title": "Ландер, Морган",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%BD%D0%B4%D0%B5%D1%80%2C%20%D0%9C%D0%BE%D1%80%D0%B3%D0%B0%D0%BD",
+      "chars": 995
+    },
+    {
+      "file": "Мурильо,_Даниэль.txt",
+      "pageid": "3609923",
+      "title": "Мурильо, Даниэль",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D1%80%D0%B8%D0%BB%D1%8C%D0%BE%2C%20%D0%94%D0%B0%D0%BD%D0%B8%D1%8D%D0%BB%D1%8C",
+      "chars": 2297
+    },
+    {
+      "file": "Аудиторская_документация.txt",
+      "pageid": "3609924",
+      "title": "Аудиторская документация",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F",
+      "chars": 2416
+    },
+    {
+      "file": "Construcciones_Metálicas_COMANSA.txt",
+      "pageid": "3609925",
+      "title": "Construcciones Metálicas COMANSA",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Construcciones%20Met%C3%A1licas%20COMANSA",
+      "chars": 4403
+    },
+    {
+      "file": "Дом_большой_мамочки.txt",
+      "pageid": "3609934",
+      "title": "Дом большой мамочки",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9%20%D0%BC%D0%B0%D0%BC%D0%BE%D1%87%D0%BA%D0%B8",
+      "chars": 1875
+    },
+    {
+      "file": "Осипенко,_Михаил_Степанович.txt",
+      "pageid": "3609937",
+      "title": "Осипенко, Михаил Степанович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B8%D0%BF%D0%B5%D0%BD%D0%BA%D0%BE%2C%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%20%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 3168
+    },
+    {
+      "file": "Kirche_in_Not.txt",
+      "pageid": "3609952",
+      "title": "Kirche in Not",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/Kirche%20in%20Not",
+      "chars": 1271
+    },
+    {
+      "file": "Моноптер.txt",
+      "pageid": "3609959",
+      "title": "Моноптер",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BD%D0%BE%D0%BF%D1%82%D0%B5%D1%80",
+      "chars": 1903
+    },
+    {
+      "file": "Атака_на_ГПСЧ.txt",
+      "pageid": "3609960",
+      "title": "Атака на ГПСЧ",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%82%D0%B0%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%93%D0%9F%D0%A1%D0%A7",
+      "chars": 7926
+    },
+    {
+      "file": "Иванов,_Фёдор_Иванович_(старшина).txt",
+      "pageid": "3878737",
+      "title": "Иванов, Фёдор Иванович (старшина)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%2C%20%D0%A4%D1%91%D0%B4%D0%BE%D1%80%20%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%20%28%D1%81%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%BD%D0%B0%29",
+      "chars": 2976
+    },
+    {
+      "file": "Аванесян,_Далита.txt",
+      "pageid": "3878757",
+      "title": "Аванесян, Далита",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D0%B0%D0%BD%D0%B5%D1%81%D1%8F%D0%BD%2C%20%D0%94%D0%B0%D0%BB%D0%B8%D1%82%D0%B0",
+      "chars": 3871
+    },
+    {
+      "file": "Иванов,_Хасан_Талибович.txt",
+      "pageid": "3878760",
+      "title": "Иванов, Хасан Талибович",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%2C%20%D0%A5%D0%B0%D1%81%D0%B0%D0%BD%20%D0%A2%D0%B0%D0%BB%D0%B8%D0%B1%D0%BE%D0%B2%D0%B8%D1%87",
+      "chars": 1694
+    },
+    {
+      "file": "Качмарчик,_Здислав.txt",
+      "pageid": "3878763",
+      "title": "Качмарчик, Здислав",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%87%D0%BC%D0%B0%D1%80%D1%87%D0%B8%D0%BA%2C%20%D0%97%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2",
+      "chars": 1320
+    },
+    {
+      "file": "Каталина_(остров).txt",
+      "pageid": "3878769",
+      "title": "Каталина (остров)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0%20%28%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%29",
+      "chars": 908
+    },
+    {
+      "file": "Кондор_(антология).txt",
+      "pageid": "3878771",
+      "title": "Кондор (антология)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D0%B4%D0%BE%D1%80%20%28%D0%B0%D0%BD%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%29",
+      "chars": 559
+    },
+    {
+      "file": "Великоборский_сельсовет.txt",
+      "pageid": "3878785",
+      "title": "Великоборский сельсовет",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%B5%D0%BB%D1%8C%D1%81%D0%BE%D0%B2%D0%B5%D1%82",
+      "chars": 1041
+    },
+    {
+      "file": "Эспиноса,_Елена.txt",
+      "pageid": "3878790",
+      "title": "Эспиноса, Елена",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%81%D0%BF%D0%B8%D0%BD%D0%BE%D1%81%D0%B0%2C%20%D0%95%D0%BB%D0%B5%D0%BD%D0%B0",
+      "chars": 1000
+    },
+    {
+      "file": "Уилтшир,_Стивен.txt",
+      "pageid": "3878795",
+      "title": "Уилтшир, Стивен",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B8%D0%BB%D1%82%D1%88%D0%B8%D1%80%2C%20%D0%A1%D1%82%D0%B8%D0%B2%D0%B5%D0%BD",
+      "chars": 1673
+    },
+    {
+      "file": "Качмарчик.txt",
+      "pageid": "3878798",
+      "title": "Качмарчик",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%87%D0%BC%D0%B0%D1%80%D1%87%D0%B8%D0%BA",
+      "chars": 582
+    },
+    {
+      "file": "Театр_пластической_драмы_на_Печерске.txt",
+      "pageid": "3878802",
+      "title": "Театр пластической драмы на Печерске",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B0%D1%82%D1%80%20%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B4%D1%80%D0%B0%D0%BC%D1%8B%20%D0%BD%D0%B0%20%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D0%BA%D0%B5",
+      "chars": 5950
+    },
+    {
+      "file": "Поселичский_сельсовет.txt",
+      "pageid": "3878806",
+      "title": "Поселичский сельсовет",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D0%B5%D0%BB%D0%B8%D1%87%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%B5%D0%BB%D1%8C%D1%81%D0%BE%D0%B2%D0%B5%D1%82",
+      "chars": 836
+    },
+    {
+      "file": "Стреличевский_сельсовет.txt",
+      "pageid": "3878823",
+      "title": "Стреличевский сельсовет",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%B5%D0%BB%D1%8C%D1%81%D0%BE%D0%B2%D0%B5%D1%82",
+      "chars": 1274
+    },
+    {
+      "file": "Маслов,_Михаил_Степанович_(педиатр).txt",
+      "pageid": "3878830",
+      "title": "Маслов, Михаил Степанович (педиатр)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BB%D0%BE%D0%B2%2C%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%20%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%20%28%D0%BF%D0%B5%D0%B4%D0%B8%D0%B0%D1%82%D1%80%29",
+      "chars": 7920
+    },
+    {
+      "file": "Банковская_система_Маврикия.txt",
+      "pageid": "3878831",
+      "title": "Банковская система Маврикия",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%20%D0%9C%D0%B0%D0%B2%D1%80%D0%B8%D0%BA%D0%B8%D1%8F",
+      "chars": 1531
+    },
+    {
+      "file": "We_Can_Do_It!.txt",
+      "pageid": "3878834",
+      "title": "We Can Do It!",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/We%20Can%20Do%20It%21",
+      "chars": 2474
+    },
+    {
+      "file": "Остзештадион.txt",
+      "pageid": "3878835",
+      "title": "Остзештадион",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D1%82%D0%B7%D0%B5%D1%88%D1%82%D0%B0%D0%B4%D0%B8%D0%BE%D0%BD",
+      "chars": 715
+    },
+    {
+      "file": "Оулу_(аэропорт).txt",
+      "pageid": "3878846",
+      "title": "Оулу (аэропорт)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%83%D0%BB%D1%83%20%28%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%29",
+      "chars": 1027
+    },
+    {
+      "file": "SummerSlam_(2003).txt",
+      "pageid": "3878852",
+      "title": "SummerSlam (2003)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/SummerSlam%20%282003%29",
+      "chars": 1134
+    },
+    {
+      "file": "Федюнинская_(Вожегодский_район).txt",
+      "pageid": "3978650",
+      "title": "Федюнинская (Вожегодский район)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%B4%D1%8E%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%28%D0%92%D0%BE%D0%B6%D0%B5%D0%B3%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29",
+      "chars": 520
+    },
+    {
+      "file": "Холдынка.txt",
+      "pageid": "3978651",
+      "title": "Холдынка",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BB%D0%B4%D1%8B%D0%BD%D0%BA%D0%B0",
+      "chars": 559
+    },
+    {
+      "file": "Черновская_(Вологодская_область).txt",
+      "pageid": "3978652",
+      "title": "Черновская (Вологодская область)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%28%D0%92%D0%BE%D0%BB%D0%BE%D0%B3%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "chars": 546
+    },
+    {
+      "file": "Якутинская.txt",
+      "pageid": "3978655",
+      "title": "Якутинская",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA%D1%83%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F",
+      "chars": 505
+    },
+    {
+      "file": "Снегиревка_(Вологодская_область).txt",
+      "pageid": "3978658",
+      "title": "Снегиревка (Вологодская область)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BD%D0%B5%D0%B3%D0%B8%D1%80%D0%B5%D0%B2%D0%BA%D0%B0%20%28%D0%92%D0%BE%D0%BB%D0%BE%D0%B3%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "chars": 507
+    },
+    {
+      "file": "Хвостово_(Ючкинский_сельсовет).txt",
+      "pageid": "3978659",
+      "title": "Хвостово (Ючкинский сельсовет)",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D0%BE%20%28%D0%AE%D1%87%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%B5%D0%BB%D1%8C%D1%81%D0%BE%D0%B2%D0%B5%D1%82%29",
+      "chars": 520
+    },
+    {
+      "file": "Конгрегационалистская_система.txt",
+      "pageid": "3978666",
+      "title": "Конгрегационалистская система",
+      "category": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
+      "chars": 1919
+    }
+  ]
+}

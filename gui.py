@@ -1,8 +1,11 @@
 """GUI: окно «Поиск в центре» (каркас 62/38) поверх CLI-логики проекта.
 
 Слева — корпус и визуализация индекса (терм -> документы), справа —
-запрос, ранжированные результаты, график топ-N и полоска бенчмарка. Запуск: python gui.py
+запрос, ранжированные результаты, график топ-N (его можно вынести в отдельное
+окно) и кнопка сравнения с линейным поиском. Запуск: python gui.py
 """
+from __future__ import annotations
+
 import os
 import re
 import sys
@@ -46,6 +49,11 @@ class SearchWindow(QMainWindow):
         self.setMinimumSize(830, 520)
         self.docs: dict = {}
         self.index: InvertedIndex | None = None
+        self._last_query = ""
+        self._last_results: list = []
+        self._graph_window: QMainWindow | None = None
+        self._detached_chart: ChartPanel | None = None
+        self._chart_sizes: list[int] = []
         self._build_ui()
         self._autostart_corpus()
 
@@ -135,20 +143,33 @@ class SearchWindow(QMainWindow):
         # Результаты и график — на вертикальном сплиттере: график можно
         # увеличить, потянув ручку вверх; старт 377/233 (соседние числа
         # Фибоначчи, ~62/38).
-        stack = QSplitter(Qt.Orientation.Vertical)
-        stack.setHandleWidth(SP_S)
-        stack.setChildrenCollapsible(False)
-        stack.addWidget(self.results)
+        self.stack = QSplitter(Qt.Orientation.Vertical)
+        self.stack.setHandleWidth(SP_S)
+        self.stack.setChildrenCollapsible(False)
+        self.stack.addWidget(self.results)
         self.chart = ChartPanel()
-        stack.addWidget(self.chart)
-        stack.setStretchFactor(0, 62)
-        stack.setStretchFactor(1, 38)
-        stack.setSizes([377, 233])
-        lay.addWidget(stack, 1)
+        self.stack.addWidget(self.chart)
+        self.stack.setStretchFactor(0, 62)
+        self.stack.setStretchFactor(1, 38)
+        self.stack.setSizes([377, 233])
+        lay.addWidget(self.stack, 1)
 
-        self.bench = QLabel("бенчмарк появится после первого запроса")
+        bottom = QHBoxLayout()
+        bottom.setSpacing(SP_S)
+        self.detach_btn = QPushButton("График в окне")
+        self.detach_btn.setToolTip("Вынести график в отдельное окно, освободив место результатам")
+        self.detach_btn.clicked.connect(self._toggle_graph_window)
+        bottom.addWidget(self.detach_btn)
+        self.compare_btn = QPushButton("Сравнить с линейным")
+        self.compare_btn.setToolTip("Замерить индексный, линейный pre и linear raw на текущем запросе")
+        self.compare_btn.setEnabled(False)
+        self.compare_btn.clicked.connect(self._run_compare)
+        bottom.addWidget(self.compare_btn)
+        self.bench = QLabel("поиск: —")
         self.bench.setObjectName("muted")
-        lay.addWidget(self.bench)
+        self.bench.setWordWrap(True)
+        bottom.addWidget(self.bench, 1)
+        lay.addLayout(bottom)
         return w
 
     # ---------- загрузка корпуса ----------
@@ -194,6 +215,11 @@ class SearchWindow(QMainWindow):
         self._current_source = source
         self.docs, self.index = docs, idx
         self.search_box.setEnabled(True)
+        self.compare_btn.setEnabled(True)
+        self.bench.setText("поиск: —")
+        self._last_query = ""
+        self._last_results = []
+        self._clear_chart("график появится после поиска")
         self.corpus_info.setText(
             f"{idx.N} документ(ов) · {len(idx.postings)} термов · {dt:.3f} с")
         self.statusBar().showMessage(source)
@@ -213,9 +239,12 @@ class SearchWindow(QMainWindow):
         query = query.strip()
         if not query:
             self.results.clear()
-            self.bench.setText("—")
-            self.chart.show_message("график появится после поиска")
+            self.bench.setText("поиск: —")
+            self._last_query = ""
+            self._last_results = []
+            self._clear_chart("график появится после поиска")
             return []
+        self._last_query = query
         if _BOOL_RE.search(query):
             try:
                 t0 = time.perf_counter()
@@ -226,15 +255,88 @@ class SearchWindow(QMainWindow):
                 return []
             self.bench.setText(f"булев поиск: {dt * 1000:.2f} мс · найдено {len(res)}")
         else:
-            stats = benchmark(self.index, self.docs, [query], TOP_N, runs=3)[0]
+            t0 = time.perf_counter()
             res = search_tfidf(self.index, query, TOP_N)
-            same = "да" if stats["same_results"] else "НЕТ"
-            self.bench.setText(
-                f"бенчмарк: индекс {stats['indexed'] * 1000:.2f} мс · наивный "
-                f"{stats['naive'] * 1000:.2f} мс · ×{stats['speedup']:.1f} · совпадение: {same}")
+            dt = time.perf_counter() - t0
+            self.bench.setText(f"поиск: {dt * 1000:.2f} мс · найдено {len(res)}")
         self._fill_results(res)
-        self.chart.show_results(res, query)
+        self._last_results = res
+        self._render_chart(res, query)
         return res
+
+    # ---------- график: встроенный / отдельное окно ----------
+    def _render_chart(self, results, query: str):
+        self.chart.show_results(results, query)
+        if self._detached_chart is not None:
+            self._detached_chart.show_results(results, query)
+
+    def _clear_chart(self, message: str):
+        self.chart.show_message(message)
+        if self._detached_chart is not None:
+            self._detached_chart.show_message(message)
+
+    def _toggle_graph_window(self):
+        """Вынести график в отдельное окно и вернуть обратно."""
+        if self._graph_window is not None:
+            self._graph_window.close()
+            return
+
+        win = QMainWindow(self)
+        win.setWindowTitle("График — IR-система")
+        win.resize(760, 520)
+        win.setAttribute(Qt.WidgetAttribute.WA_DeleteOnClose, True)
+        chart = ChartPanel()
+        win.setCentralWidget(chart)
+        win.destroyed.connect(self._on_graph_window_closed)
+
+        self._graph_window = win
+        self._detached_chart = chart
+        self.detach_btn.setText("Вернуть график")
+
+        # Освобождаем место результатам, пока график живёт в своём окне.
+        self._chart_sizes = self.stack.sizes()
+        self.chart.hide()
+        if self._last_results:
+            chart.show_results(self._last_results, self._last_query)
+        else:
+            chart.show_message("график появится после поиска")
+        win.show()
+
+    def _on_graph_window_closed(self, *_):
+        self._graph_window = None
+        self._detached_chart = None
+        self.detach_btn.setText("График в окне")
+        self.chart.show()
+        if self._chart_sizes:
+            self.stack.setSizes(self._chart_sizes)
+        if self._last_results:
+            self.chart.show_results(self._last_results, self._last_query)
+        else:
+            self.chart.show_message("график появится после поиска")
+
+    def _run_compare(self):
+        """Явное сравнение с линейными baseline — чтобы не тормозить каждый поиск."""
+        if self.index is None:
+            return
+        query = (getattr(self, "_last_query", "") or self.search_box.text()).strip()
+        if not query:
+            return
+        if _BOOL_RE.search(query):
+            QMessageBox.information(
+                self, "Сравнение",
+                "Сравнение доступно для ранжированного запроса, без булевых операторов.")
+            return
+        QApplication.setOverrideCursor(Qt.CursorShape.WaitCursor)
+        try:
+            stats = benchmark(self.index, self.docs, [query], TOP_N,
+                              runs=3, warmup=1)[0]
+        finally:
+            QApplication.restoreOverrideCursor()
+        same = "да" if stats["same_pre"] and stats["same_raw"] else "НЕТ"
+        self.bench.setText(
+            f"индекс {stats['indexed'] * 1000:.2f} мс · pre {stats['linear_pre'] * 1000:.2f} мс "
+            f"(×{stats['speedup_pre']:.1f}) · raw {stats['linear_raw'] * 1000:.2f} мс "
+            f"(×{stats['speedup_raw']:.1f}) · совпадение: {same}")
 
     def _fill_results(self, res):
         self.results.clear()

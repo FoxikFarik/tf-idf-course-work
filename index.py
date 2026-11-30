@@ -71,13 +71,21 @@ class InvertedIndex:
         return heapq.nlargest(n, pairs, key=lambda x: (x[1], x[0]))
 
     def dump(self, limit: int = 30) -> str:
-        """Текстовый вид индекса: слово → документы[позиции]."""
+        """Текстовый вид индекса: слово → документы[позиции].
+        Показываем самые частые термы: так видны слова, а не числа и хвост."""
         lines = []
-        for t in self.vocab()[:limit]:
-            parts = [f"{d}{pos}" for d, pos in self.postings[t].items()]
+        candidates = [t for t in self.postings if not t.isdigit()]
+        for t in sorted(candidates, key=lambda x: (-self.df(x), x))[:limit]:
+            items = list(self.postings[t].items())
+            parts = []
+            for d, pos in items[:8]:
+                shown = ",".join(map(str, pos[:5]))
+                parts.append(f"{d}[{shown}{'…' if len(pos) > 5 else ''}]")
+            if len(items) > 8:
+                parts.append(f"… ещё {len(items) - 8} док.")
             lines.append(f"{t:<16} df={self.df(t):<3} → " + "; ".join(parts))
-        if len(self.postings) > limit:
-            lines.append(f"... ещё {len(self.postings) - limit} термов")
+        if len(candidates) > limit:
+            lines.append(f"... ещё {len(candidates) - limit} термов")
         return "\n".join(lines)
 
     # ---------- ранжирование (косинусная близость) ----------

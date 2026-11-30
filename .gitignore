@@ -8,6 +8,10 @@ __pycache__/
 # графики viz.py
 *.png
 
+# результаты бенчмарков
+bench.json
+scaling.json
+
 # внутренние файлы Sharrowkin
 .sharrowkin/
 
